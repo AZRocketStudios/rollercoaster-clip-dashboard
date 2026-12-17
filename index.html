@@ -87,7 +87,7 @@
       <div class="sidebar-footer">
         <div class="policy-card">
           <div class="policy-title">Handoff Guardrail</div>
-          <p id="sidebarPolicyText">0 clips posted. Clips only enter Kade's Approved Trial Reels Drive folder with Heston's OK.</p>
+          <p id="sidebarPolicyText">0 clips posted. Approved clips upload immediately to Kade's Approved Trial Reels Drive folder upon passing QA.</p>
           <a id="sidebarDriveLink" href="https://drive.google.com/drive/folders/1bPeTgL6X0_dQWF20U7JRsL8PlodEwECO" target="_blank" rel="noopener" class="policy-link">Open Approved Drive Folder ↗</a>
         </div>
 
@@ -105,6 +105,9 @@
 
     <!-- Main Content -->
     <main class="main-content">
+      <!-- Live Pipeline Strip -->
+      <section class="pipeline-strip" id="pipelineStrip" aria-label="Live Pipeline Status"></section>
+
       <!-- Top Header & KPI Bar -->
       <div class="page-header">
         <div>
@@ -148,6 +151,8 @@
         <div class="video-sidebar">
           <div id="videoVersionTabs" class="version-tabs"></div>
           <div id="videoMetaDetails" class="video-meta-details"></div>
+          <div id="videoHandoffBox" class="handoff-box hidden"></div>
+          <div id="videoVersionHistory" class="version-history-panel"></div>
           <div class="video-modal-actions" id="videoModalActions"></div>
         </div>
       </div>

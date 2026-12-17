@@ -514,3 +514,101 @@ tbody tr:hover { background: var(--bg-subtle); }
   .video-modal-body { grid-template-columns: 1fr; }
   .form-grid-2 { grid-template-columns: 1fr; }
 }
+
+/* Live Pipeline Strip */
+.pipeline-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.10), rgba(56, 189, 248, 0.06));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+}
+.pipe-stat {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 6px 10px; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border);
+}
+.pipe-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+.pipe-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.pipe-dot.green { background: var(--green); }
+.pipe-dot.amber { background: var(--amber); }
+.pipe-dot.purple { background: var(--purple); }
+.pipe-dot.accent { background: var(--accent); }
+.pipe-val { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+.pipe-sub { font-size: 11px; color: var(--text-dim); }
+
+/* Kade Handoff Box */
+.handoff-box {
+  background: rgba(34, 197, 94, 0.07);
+  border: 1px solid rgba(34, 197, 94, 0.30);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.handoff-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+.handoff-title { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--green); }
+.handoff-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* Inline Trial Reel Performance Logger */
+details.perf-box {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: 9px; padding: 9px 12px;
+}
+details.perf-box summary {
+  cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--text); list-style: none;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+details.perf-box summary::-webkit-details-marker { display: none; }
+.perf-inline-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.perf-inline-grid label { font-size: 10.5px; font-weight: 600; color: var(--text-dim); display: block; margin-bottom: 3px; text-transform: uppercase; }
+.perf-inline-grid input { padding: 6px 8px; font-size: 12px; }
+.perf-summary-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; font-size: 12px; }
+
+/* Priority Render Next Button */
+.btn-priority {
+  background: transparent; border-color: rgba(245, 158, 11, 0.4); color: var(--amber);
+}
+.btn-priority:hover { background: var(--amber-soft); border-color: var(--amber); }
+.btn-priority.is-active {
+  background: var(--amber); border-color: var(--amber); color: #111; font-weight: 700;
+}
+.clip-card.is-priority {
+  border-color: rgba(245, 158, 11, 0.55);
+  box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.18);
+}
+
+/* Version History Timeline in Video Modal */
+.version-history-panel {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+.vh-heading {
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text-muted); margin-bottom: 8px;
+}
+.vh-list { display: flex; flex-direction: column; gap: 8px; }
+.vh-item {
+  position: relative;
+  padding: 8px 10px 8px 14px;
+  border-radius: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  font-size: 12px;
+}
+.vh-item.vh-approved { border-left-color: var(--green); }
+.vh-item.vh-rejected { border-left-color: var(--red); }
+.vh-item.vh-in_qa { border-left-color: var(--amber); }
+.vh-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; margin-bottom: 4px; }
+.vh-reason { color: var(--text-muted); line-height: 1.4; }
+.vh-time { font-size: 10.5px; color: var(--text-dim); font-family: var(--font-mono); margin-top: 3px; }
+
+@media (max-width: 960px) {
+  .pipeline-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .perf-inline-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

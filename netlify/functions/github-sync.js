@@ -184,7 +184,9 @@ exports.handler = async function handler(event) {
         "qaScore",
         "qaNote",
         "driveFiles",
-        "actualPerformance"
+        "actualPerformance",
+        "priority",
+        "prioritizedAt"
       ];
       for (const key of allowed) {
         if (Object.prototype.hasOwnProperty.call(patch, key)) {

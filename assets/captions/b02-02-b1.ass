@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapA,Poppins,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: HookA,Poppins,80,&H00FFFFFF,&H00FFFFFF,&H50101010,&H00000000,-1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: CapB,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,0,0,0,0,100,100,1,0,3,16,0,5,60,60,0,1
+Style: TitleB,Barlow Condensed Black,104,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+Style: Note988,Poppins,28,&H00FFFFFF,&H00FFFFFF,&H88000000,&H00000000,-1,0,0,0,100,100,0,0,3,12,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TitleB,,0,0,0,,{\pos(540,960)}LIFE IS NOT BETTER WITHOUT\NYOU IN IT. YOU NEED TO STAY.
+Dialogue: 2,0:00:02.20,0:00:26.36,Note988,,0,0,0,,{\pos(540,1480)}If you're struggling, call or text 988 (Suicide & Crisis Lifeline)
+Dialogue: 1,0:00:00.50,0:00:02.20,CapB,,0,0,0,,{\pos(540,770)}BUT I PROMISE YOU
+Dialogue: 1,0:00:02.20,0:00:03.86,CapB,,0,0,0,,{\pos(540,1170)}THAT EVERYBODY
+Dialogue: 1,0:00:03.86,0:00:05.18,CapB,,0,0,0,,{\pos(540,1170)}THAT CARES ABOUT YOU
+Dialogue: 1,0:00:05.18,0:00:07.06,CapB,,0,0,0,,{\pos(540,1170)}WOULD RATHER
+Dialogue: 1,0:00:07.06,0:00:09.18,CapB,,0,0,0,,{\pos(540,1170)}SEE YOU EVERY DAY
+Dialogue: 1,0:00:09.18,0:00:10.52,CapB,,0,0,0,,{\pos(540,1170)}AND BE THERE
+Dialogue: 1,0:00:10.52,0:00:11.12,CapB,,0,0,0,,{\pos(540,1170)}FOR YOU
+Dialogue: 1,0:00:11.12,0:00:11.96,CapB,,0,0,0,,{\pos(540,1170)}THAN TO GO
+Dialogue: 1,0:00:11.96,0:00:13.92,CapB,,0,0,0,,{\pos(540,1170)}ONE SECOND\NWITHOUT YOU.
+Dialogue: 1,0:00:14.88,0:00:15.72,CapB,,0,0,0,,{\pos(540,1170)}THAT YOU WILL
+Dialogue: 1,0:00:15.72,0:00:16.32,CapB,,0,0,0,,{\pos(540,1170)}BE {\c&H0000B3FF&}MISSED{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.32,0:00:17.10,CapB,,0,0,0,,{\pos(540,1170)}AND YOU WILL
+Dialogue: 1,0:00:17.10,0:00:17.84,CapB,,0,0,0,,{\pos(540,1170)}BE GRIEVED
+Dialogue: 1,0:00:17.84,0:00:19.24,CapB,,0,0,0,,{\pos(540,1170)}AND WANTED
+Dialogue: 1,0:00:19.24,0:00:21.22,CapB,,0,0,0,,{\pos(540,1170)}AND THAT LIFE
+Dialogue: 1,0:00:21.22,0:00:22.10,CapB,,0,0,0,,{\pos(540,1170)}IS NOT BETTER
+Dialogue: 1,0:00:22.10,0:00:23.36,CapB,,0,0,0,,{\pos(540,1170)}WITHOUT YOU IN IT,
+Dialogue: 1,0:00:23.70,0:00:24.00,CapB,,0,0,0,,{\pos(540,1170)}THAT YOU
+Dialogue: 1,0:00:24.00,0:00:24.96,CapB,,0,0,0,,{\pos(540,1170)}{\c&H0000B3FF&}NEED TO STAY,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.36,0:00:26.36,CapB,,0,0,0,,{\pos(540,1170)}THAT {\c&H0000B3FF&}YOU MATTER.{\c&H00FFFFFF&}

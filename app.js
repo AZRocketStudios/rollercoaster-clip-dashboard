@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  const LIFELINE_TEXT =
+    "If you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.";
+
   const state = {
     db: null,
     section: "batches",
@@ -21,7 +24,8 @@
       minIg: 0,
       only988: false,
       onlyVideo: false,
-      sort: "ig_desc",
+      onlyPriority: false,
+      sort: "priority_ig",
       search: ""
     },
     episodesSearch: "",
@@ -117,6 +121,84 @@
     return (state.db?.clips || []).find((c) => c.id === id) || null;
   }
 
+  function isApproved(c) {
+    return (c.status || "").toLowerCase().startsWith("approved");
+  }
+
+  function isScoutedQueue(c) {
+    const s = (c.status || "").toLowerCase();
+    return s.includes("queued") || s.includes("paused") || s.includes("held");
+  }
+
+  function buildHandoffText(c) {
+    const lines = [
+      "TITLE:",
+      c.postTitle || c.hook || "",
+      "",
+      "CAPTION / DESCRIPTION:",
+      c.postDesc || ""
+    ];
+    if (c.flag988 && !(c.postDesc || "").includes("988lifeline.org")) {
+      lines.push("", LIFELINE_TEXT);
+    }
+    lines.push(
+      "",
+      "HASHTAGS:",
+      c.postHashtags || "",
+      "",
+      "ON-SCREEN HOOK:",
+      c.hook || ""
+    );
+    if (c.driveFiles && c.driveFiles.length) {
+      lines.push("", "DRIVE LINKS:");
+      for (const df of c.driveFiles) {
+        lines.push("- " + df.label + ": " + df.url);
+      }
+    }
+    return lines.join("\n");
+  }
+
+  function getPerformanceFlag(c) {
+    const p = c.actualPerformance || {};
+    const hasViews = p.views !== null && p.views !== undefined && p.views !== "";
+    const hasRet = p.retentionPct !== null && p.retentionPct !== undefined && p.retentionPct !== "";
+    const hasShares = p.shares !== null && p.shares !== undefined && p.shares !== "";
+    if (!hasViews && !hasRet && !hasShares) return null;
+
+    const views = hasViews ? Number(p.views) : null;
+    const ret = hasRet ? Number(p.retentionPct) : null;
+    const shares = hasShares ? Number(p.shares) : 0;
+
+    // Composite actual score (0-100 scale) vs predicted IG score
+    const viewScore = views !== null ? Math.min(100, Math.round((views / 6000) * 85)) : 0;
+    const retScore = ret !== null ? Math.min(100, Math.round((ret / 50) * 90)) : 0;
+    const shareBonus = Math.min(15, Math.round(shares / 10));
+    const composite = Math.min(100, Math.max(viewScore, retScore) + shareBonus);
+
+    if ((views !== null && views >= 5000) || (ret !== null && ret >= 45) || composite >= (c.ig || 80)) {
+      return {
+        code: "promote",
+        label: "Promote to Main Page",
+        pillClass: "pill-green",
+        composite
+      };
+    }
+    if ((ret !== null && ret < 30) || (views !== null && views < 1500 && shares < 25)) {
+      return {
+        code: "rehook",
+        label: "Re-hook & Retest",
+        pillClass: "pill-red",
+        composite
+      };
+    }
+    return {
+      code: "monitor",
+      label: "Monitoring",
+      pillClass: "pill-blue",
+      composite
+    };
+  }
+
   // --- Theme ---
   function initTheme() {
     const saved = localStorage.getItem("rc_theme") || "dark";
@@ -204,20 +286,56 @@
     document.getElementById("sidebarBackdrop").classList.add("hidden");
   }
 
-  // --- KPIs & Nav Counts ---
+  // --- LIVE PIPELINE STRIP + KPIs + NAV COUNTS ---
   function renderChrome() {
     const clips = state.db.clips || [];
     const scanned = state.db.scannedEpisodes || [];
     const unscanned = state.db.unscannedEpisodes || [];
+    const batches = [...new Set(clips.map((c) => c.batch))].sort();
+    const batchRange = batches.length ? batches[0].replace("Batch ", "B") + "–" + batches[batches.length - 1].replace("Batch ", "B") : "";
+
     const picks80 = clips.filter((c) => c.ig >= 80).length;
-    const approvedClips = clips.filter((c) => (c.status || "").toLowerCase().startsWith("approved"));
-    const approvedEdits = approvedClips.reduce((acc, c) => acc + Math.max(1, (c.videos || []).length), 0);
-    const inProgress = clips.filter((c) => {
+    const inDriveClips = clips.filter((c) => (c.status || "").toLowerCase().includes("in drive"));
+    const inDriveEdits = inDriveClips.reduce((acc, c) => acc + Math.max(1, (c.videos || []).length), 0);
+    const inEditReview = clips.filter((c) => {
       const s = (c.status || "").toLowerCase();
-      return s.includes("in qa") || s.includes("re-render") || s.includes("rejected");
+      return s.includes("in qa") || s.includes("re-render") || s.includes("rejected") || s.includes("editing");
     }).length;
+    const scouted80Ready = clips.filter((c) => c.ig >= 80 && isScoutedQueue(c)).length;
+    const bankedTotal = inDriveEdits + scouted80Ready;
+    const wksMin = (bankedTotal / 14).toFixed(1);
+    const wksMax = (bankedTotal / 7).toFixed(1);
+
     const renderedCount = clips.filter((c) => (c.videos || []).length > 0).length;
     const longFormUnscanned = unscanned.filter((e) => e.isLongForm).length;
+    const prioritizedCount = clips.filter((c) => c.priority).length;
+
+    // Live Pipeline Strip
+    const strip = document.getElementById("pipelineStrip");
+    if (strip) {
+      strip.innerHTML = `
+        <div class="pipe-stat">
+          <div class="pipe-label"><span class="pipe-dot green"></span>In Drive (Approved)</div>
+          <div class="pipe-val">${inDriveClips.length} clips · ${inDriveEdits} edits</div>
+          <div class="pipe-sub">Ready for Kade's Trial Reels</div>
+        </div>
+        <div class="pipe-stat">
+          <div class="pipe-label"><span class="pipe-dot amber"></span>In Editing / Review</div>
+          <div class="pipe-val">${inEditReview}</div>
+          <div class="pipe-sub">${prioritizedCount ? prioritizedCount + " flagged Render Next ★" : "QA queue clear"}</div>
+        </div>
+        <div class="pipe-stat">
+          <div class="pipe-label"><span class="pipe-dot purple"></span>Scouted 80+ Ready to Edit</div>
+          <div class="pipe-val">${scouted80Ready}</div>
+          <div class="pipe-sub">High-conviction IG 80+ picks</div>
+        </div>
+        <div class="pipe-stat" title="${bankedTotal} total banked reels (${inDriveEdits} approved edits + ${scouted80Ready} scouted 80+ picks) at 1–2 reels/day">
+          <div class="pipe-label"><span class="pipe-dot accent"></span>Weeks of Reels Banked</div>
+          <div class="pipe-val">${wksMin}–${wksMax} wks</div>
+          <div class="pipe-sub">${bankedTotal} reels @ 1–2/day</div>
+        </div>
+      `;
+    }
 
     document.getElementById("navCountBatches").textContent = String(clips.length);
     document.getElementById("navCountEpisodes").textContent = String(scanned.length);
@@ -239,12 +357,12 @@
     }
 
     const kpiHtml = [
-      { label: "Clips Scouted", val: clips.length, sub: [...new Set(clips.map((c) => c.batch))].length + " batches (B01–B06)" },
+      { label: "Clips Scouted", val: clips.length, sub: batches.length + " batches (" + batchRange + ")" },
       { label: "80+ IG Picks", val: picks80, sub: Math.round((picks80 / Math.max(1, clips.length)) * 100) + "% of catalog" },
-      { label: "QA Approved", val: approvedClips.length + " clips", sub: approvedEdits + " rendered 1080p edits" },
-      { label: "In QA / Rejected", val: inProgress, sub: inProgress === 0 ? "All renders cleared" : "Needs attention" },
+      { label: "Approved in Drive", val: inDriveClips.length + " clips", sub: inDriveEdits + " 1080p edits uploaded" },
       { label: "Episodes Mined", val: scanned.length, sub: unscanned.length + " unscanned (" + longFormUnscanned + " ≥20m)" },
-      { label: "Posted", val: state.db.meta?.totalPosted ?? 0, sub: "Drive handoff needs Heston OK" }
+      { label: "988 Flagged", val: clips.filter((c) => c.flag988).length, sub: "Auto-includes Lifeline note" },
+      { label: "Posted", val: state.db.meta?.totalPosted ?? 0, sub: "Auto-uploads to Drive on QA pass" }
     ].map((k) => `
       <div class="kpi-card">
         <div class="kpi-label">${esc(k.label)}</div>
@@ -278,6 +396,7 @@
       if (f.minIg > 0 && c.ig < f.minIg) return false;
       if (f.only988 && !c.flag988) return false;
       if (f.onlyVideo && !(c.videos && c.videos.length > 0)) return false;
+      if (f.onlyPriority && !c.priority) return false;
       if (q) {
         const hay = [c.id, c.batch, c.episode, c.speaker, c.hook, c.quote, c.postTitle, c.postHashtags, c.patternFull, c.status]
           .join(" ").toLowerCase();
@@ -287,6 +406,12 @@
     });
 
     list.sort((a, b) => {
+      if (f.sort === "priority_ig") {
+        const pa = a.priority ? 1 : 0;
+        const pb = b.priority ? 1 : 0;
+        if (pb !== pa) return pb - pa;
+        return b.ig - a.ig || b.yt - a.yt;
+      }
       if (f.sort === "ig_desc") return b.ig - a.ig || b.yt - a.yt;
       if (f.sort === "yt_desc") return b.yt - a.yt || b.ig - a.ig;
       if (f.sort === "qa_desc") return (b.qaScore ?? -1) - (a.qaScore ?? -1) || b.ig - a.ig;
@@ -300,11 +425,14 @@
   function renderClipCard(c) {
     const hasVideo = c.videos && c.videos.length > 0;
     const isRejected = (c.status || "").toLowerCase().includes("rejected");
+    const approved = isApproved(c);
+    const scouted = isScoutedQueue(c);
     const perf = c.actualPerformance || {};
-    const hasActuals = perf.posted || perf.views !== null;
+    const perfFlag = getPerformanceFlag(c);
+    const hasActuals = perfFlag !== null || Boolean(perf.postedDate);
 
     const thumbHtml = c.thumbnail ? `
-      <div class="clip-mini-thumb" data-play-clip="${esc(c.id)}" data-play-idx="0" title="Play rendered reel">
+      <div class="clip-mini-thumb" data-play-clip="${esc(c.id)}" data-play-idx="0" title="Play 1080p rendered reel">
         <img src="${esc(c.thumbnail)}" alt="${esc(c.id)} frame 0" loading="lazy" />
         ${hasVideo ? '<div class="play-overlay"><div class="play-circle"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></div></div>' : ""}
       </div>
@@ -316,12 +444,62 @@
       </button>
     `).join("") : "";
 
-    const driveLinks = (c.driveFiles || []).map((df) => `
-      <a href="${esc(df.url)}" target="_blank" rel="noopener" class="btn btn-secondary btn-xs">Drive: ${esc(df.label)} ↗</a>
-    `).join("");
+    const handoffBoxHtml = approved ? `
+      <div class="handoff-box">
+        <div class="handoff-head">
+          <span class="handoff-title">Kade Handoff Package</span>
+          ${c.flag988 ? '<span class="status-pill pill-red">Includes 988 Lifeline Note</span>' : ""}
+        </div>
+        <div class="handoff-actions">
+          ${(c.driveFiles || []).map((df) => `
+            <a href="${esc(df.url)}" target="_blank" rel="noopener" class="btn btn-secondary btn-xs">Open in Drive (${esc(df.label)}) ↗</a>
+          `).join("")}
+          <button type="button" class="btn btn-primary btn-xs" data-copy-handoff="${esc(c.id)}">Copy Handoff Package</button>
+        </div>
+      </div>
+    ` : "";
+
+    const perfBoxHtml = (approved || hasActuals) ? `
+      <details class="perf-box">
+        <summary>
+          <span>Trial Reel Performance ${hasActuals ? "(Logged)" : "(Log Actuals)"}</span>
+          ${perfFlag ? `<span class="status-pill ${perfFlag.pillClass}">${esc(perfFlag.label)}</span>` : '<span class="text-muted" style="font-size:11.5px;">Predicted IG ' + c.ig + ' · Not logged</span>'}
+        </summary>
+        <form class="inline-perf-form" data-inline-perf="${esc(c.id)}">
+          <div class="perf-inline-grid">
+            <div>
+              <label>Posted Date</label>
+              <input type="date" name="postedDate" value="${esc(perf.postedDate || "")}" />
+            </div>
+            <div>
+              <label>Views</label>
+              <input type="number" min="0" name="views" value="${perf.views ?? ""}" placeholder="e.g. 6400" />
+            </div>
+            <div>
+              <label>Retention %</label>
+              <input type="number" min="0" max="200" step="0.1" name="retentionPct" value="${perf.retentionPct ?? ""}" placeholder="e.g. 48.5" />
+            </div>
+            <div>
+              <label>Shares</label>
+              <input type="number" min="0" name="shares" value="${perf.shares ?? ""}" placeholder="e.g. 120" />
+            </div>
+          </div>
+          <div class="perf-summary-row">
+            <button type="submit" class="btn btn-secondary btn-xs">Save Performance</button>
+            <span class="text-muted">Pred IG <strong>${c.ig}</strong> vs. Actual: ${perfFlag ? `<strong>${esc(perfFlag.label)}</strong> (score ${perfFlag.composite})` : "enter views/retention to compute"}</span>
+          </div>
+        </form>
+      </details>
+    ` : "";
+
+    const priorityBtnHtml = scouted ? `
+      <button class="btn btn-priority btn-xs ${c.priority ? "is-active" : ""}" data-prioritize-clip="${esc(c.id)}">
+        ${c.priority ? "★ Priority — Render Next" : "☆ Render Next"}
+      </button>
+    ` : "";
 
     return `
-      <article class="clip-card ${isRejected ? "is-rejected" : ""}" data-clip-id="${esc(c.id)}">
+      <article class="clip-card ${isRejected ? "is-rejected" : ""} ${c.priority ? "is-priority" : ""}" data-clip-id="${esc(c.id)}">
         <div class="clip-card-top">
           ${thumbHtml}
           <div class="clip-head-info">
@@ -329,8 +507,10 @@
               <span class="clip-id">${esc(c.id)}</span>
               <span class="status-pill pill-neutral">${esc(c.batch)}</span>
               <span class="status-pill ${statusClass(c.status)}">${esc(c.status)}</span>
+              ${c.priority ? '<span class="status-pill pill-amber">★ Render Next</span>' : ""}
               ${c.qaScore !== null && c.qaScore !== undefined ? `<span class="score-chip qa">QA ${esc(c.qaScore)}/100</span>` : ""}
               ${c.flag988 ? '<span class="status-pill pill-red">988 Lifeline</span>' : ""}
+              ${perfFlag ? `<span class="status-pill ${perfFlag.pillClass}">${esc(perfFlag.label)}</span>` : ""}
             </div>
             <h3 class="clip-hook">${esc(c.hook)}</h3>
             <div class="clip-episode-line">
@@ -346,12 +526,16 @@
           <span class="score-chip ${c.ig >= 85 ? "high" : c.ig >= 80 ? "mid" : ""}">IG ${esc(c.ig)}</span>
           <span class="score-chip">YT ${esc(c.yt)}</span>
           <span class="status-pill pill-neutral" title="${esc(c.patternFull)}">${esc(c.pattern)}</span>
-          ${hasActuals ? `<span class="score-chip high">Actual: ${fmtViews(perf.views)} views</span>` : ""}
+          ${perf.views !== null && perf.views !== undefined ? `<span class="score-chip high">${fmtViews(perf.views)} views</span>` : ""}
+          ${perf.retentionPct !== null && perf.retentionPct !== undefined ? `<span class="score-chip">${perf.retentionPct}% ret</span>` : ""}
         </div>
 
         <blockquote class="clip-quote" title="Click to expand" data-toggle-quote>${esc(c.quote)}</blockquote>
 
         ${c.qaNote ? `<div class="clip-qa-note"><strong>QA / Note:</strong> ${esc(c.qaNote)}</div>` : ""}
+
+        ${handoffBoxHtml}
+        ${perfBoxHtml}
 
         <details class="social-box">
           <summary>
@@ -377,7 +561,7 @@
         <div class="clip-card-footer">
           <div class="clip-footer-left">
             ${playBtns}
-            ${driveLinks}
+            ${priorityBtnHtml}
           </div>
           <div class="clip-footer-right">
             <button class="btn btn-ghost btn-xs" data-manage-clip="${esc(c.id)}">Assets &amp; Edit</button>
@@ -406,6 +590,7 @@
       const btns = c.videos.map((v, idx) => `
         <button class="btn btn-primary btn-xs" data-play-clip="${esc(c.id)}" data-play-idx="${idx}">▶ ${esc(v.version)}</button>
       `).join("");
+      const firstDrive = (c.driveFiles || [])[0];
       return `
         <div class="showcase-card">
           <div class="thumb-wrap" data-play-clip="${esc(c.id)}" data-play-idx="0">
@@ -426,10 +611,11 @@
           </div>
           <div class="showcase-body">
             <div class="showcase-hook">${esc(c.hook)}</div>
-            <div class="showcase-meta">${esc(c.speaker)} · IG ${c.ig} / YT ${c.yt}</div>
+            <div class="showcase-meta">${esc(c.speaker)} · IG ${c.ig} / YT ${c.yt}${c.flag988 ? " · 988" : ""}</div>
             <div class="showcase-actions">
               ${btns}
-              <button class="btn btn-danger-outline btn-xs" data-unapprove-clip="${esc(c.id)}">Unapprove</button>
+              ${firstDrive ? `<a href="${esc(firstDrive.url)}" target="_blank" rel="noopener" class="btn btn-secondary btn-xs">Drive ↗</a>` : ""}
+              <button class="btn btn-ghost btn-xs" data-copy-handoff="${esc(c.id)}">Copy Handoff</button>
             </div>
           </div>
         </div>
@@ -450,8 +636,8 @@
       <div class="section-block">
         <div class="section-head">
           <div>
-            <h2>Rendered &amp; Ready Reels (${renderedClips.length} clips · ${renderedClips.reduce((a, c) => a + c.videos.length, 0)} 1080p edits)</h2>
-            <p>Click any thumbnail or Play button to stream full 1080x1920 H.264/AAC previews right inside the dashboard.</p>
+            <h2>Approved &amp; In Drive Reels (${renderedClips.length} clips · ${renderedClips.reduce((a, c) => a + c.videos.length, 0)} 1080p edits)</h2>
+            <p>Click any thumbnail or Play button for full 1080x1920 playback + Version History, or copy Kade's handoff bundle in one click.</p>
           </div>
         </div>
         <div class="showcase-grid">${showcaseHtml}</div>
@@ -484,7 +670,7 @@
             <div>
               <label class="field-label-sm" for="fEpisode">Episode</label>
               <select id="fEpisode">
-                <option value="all">All 23 Scanned Episodes</option>
+                <option value="all">All ${episodes.length} Scanned Episodes</option>
                 ${episodes.map((ep) => `<option value="${esc(ep.id)}" ${state.filters.episode === ep.id ? "selected" : ""}>${esc(ep.guest)} — ${esc(ep.title.slice(0, 38))}</option>`).join("")}
               </select>
             </div>
@@ -511,6 +697,7 @@
             <div>
               <label class="field-label-sm" for="fSort">Sort By</label>
               <select id="fSort">
+                <option value="priority_ig" ${state.filters.sort === "priority_ig" ? "selected" : ""}>Priority First, then IG</option>
                 <option value="ig_desc" ${state.filters.sort === "ig_desc" ? "selected" : ""}>Predicted IG (High → Low)</option>
                 <option value="yt_desc" ${state.filters.sort === "yt_desc" ? "selected" : ""}>Predicted YT (High → Low)</option>
                 <option value="qa_desc" ${state.filters.sort === "qa_desc" ? "selected" : ""}>QA Score (High → Low)</option>
@@ -523,7 +710,8 @@
           <div class="filter-row-bottom">
             <div class="filter-toggles">
               <label class="toggle-label"><input type="checkbox" id="fOnlyVideo" ${state.filters.onlyVideo ? "checked" : ""} /> Has Video Preview</label>
-              <label class="toggle-label"><input type="checkbox" id="fOnly988" ${state.filters.only988 ? "checked" : ""} /> 988 Lifeline Flagged Only</label>
+              <label class="toggle-label"><input type="checkbox" id="fOnlyPriority" ${state.filters.onlyPriority ? "checked" : ""} /> ★ Priority (Render Next)</label>
+              <label class="toggle-label"><input type="checkbox" id="fOnly988" ${state.filters.only988 ? "checked" : ""} /> 988 Lifeline Flagged</label>
             </div>
             <div class="text-muted" style="font-size:12px;">${filtered.length} matching clips</div>
           </div>
@@ -566,12 +754,16 @@
       state.filters.onlyVideo = e.target.checked;
       renderBatchesView();
     });
+    document.getElementById("fOnlyPriority")?.addEventListener("change", (e) => {
+      state.filters.onlyPriority = e.target.checked;
+      renderBatchesView();
+    });
     document.getElementById("fOnly988")?.addEventListener("change", (e) => {
       state.filters.only988 = e.target.checked;
       renderBatchesView();
     });
     document.getElementById("resetFiltersBtn")?.addEventListener("click", () => {
-      state.filters = { batch: "all", status: "all", episode: "all", speaker: "all", pattern: "all", minIg: 0, only988: false, onlyVideo: false, sort: "ig_desc", search: "" };
+      state.filters = { batch: "all", status: "all", episode: "all", speaker: "all", pattern: "all", minIg: 0, only988: false, onlyVideo: false, onlyPriority: false, sort: "priority_ig", search: "" };
       renderBatchesView();
     });
   }
@@ -589,7 +781,7 @@
       const epClips = (state.db.clips || []).filter((c) => c.episodeId === ep.id);
       const rows = epClips.map((c) => `
         <tr>
-          <td class="mono"><strong>${esc(c.id)}</strong></td>
+          <td class="mono"><strong>${esc(c.id)}</strong>${c.priority ? ' <span title="Render Next">★</span>' : ""}</td>
           <td><span class="status-pill ${statusClass(c.status)}">${esc(c.status)}</span></td>
           <td><a href="${esc(c.startLink)}" target="_blank" rel="noopener" class="mono">${esc(c.start)}–${esc(c.end)} (${c.duration}s) ↗</a></td>
           <td>${esc(c.hook)}</td>
@@ -597,6 +789,7 @@
           <td>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
               ${c.videos?.length ? `<button class="btn btn-primary btn-xs" data-play-clip="${esc(c.id)}" data-play-idx="0">▶ Play</button>` : ""}
+              ${isScoutedQueue(c) ? `<button class="btn btn-priority btn-xs ${c.priority ? "is-active" : ""}" data-prioritize-clip="${esc(c.id)}">${c.priority ? "★ Priority" : "☆ Next"}</button>` : ""}
               <button class="btn btn-ghost btn-xs" data-manage-clip="${esc(c.id)}">Manage</button>
               <button class="btn btn-danger-outline btn-xs" data-unapprove-clip="${esc(c.id)}">Unapprove</button>
             </div>
@@ -668,13 +861,14 @@
     const maxBucket = Math.max(1, ...buckets.map((b) => b.count));
 
     const patMap = {};
-    for (const c of clips) {
-      patMap[c.pattern] = (patMap[c.pattern] || 0) + 1;
-    }
+    for (const c of clips) patMap[c.pattern] = (patMap[c.pattern] || 0) + 1;
     const patEntries = Object.entries(patMap).sort((a, b) => b[1] - a[1]);
     const maxPat = Math.max(1, ...patEntries.map((x) => x[1]));
 
     const qaReviewed = clips.filter((c) => c.qaScore !== null && c.qaScore !== undefined);
+    const promoteCount = clips.filter((c) => getPerformanceFlag(c)?.code === "promote").length;
+    const rehookCount = clips.filter((c) => getPerformanceFlag(c)?.code === "rehook").length;
+
     const sorted = [...clips].sort((a, b) => {
       if (state.scoresSort === "qa_desc") return (b.qaScore ?? -1) - (a.qaScore ?? -1) || b.ig - a.ig;
       if (state.scoresSort === "yt_desc") return b.yt - a.yt || b.ig - a.ig;
@@ -705,7 +899,11 @@
           `).join("")}
         </div>
         <div class="panel-card">
-          <h3>QA Reviewed vs. Predicted</h3>
+          <h3>QA Reviewed &amp; Trial-Reel Flags</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="status-pill pill-green">Promote to Main Page: ${promoteCount}</span>
+            <span class="status-pill pill-red">Re-hook &amp; Retest: ${rehookCount}</span>
+          </div>
           ${qaReviewed.map((c) => `
             <div class="bar-row">
               <div class="bar-label mono">${esc(c.id)}</div>
@@ -718,8 +916,8 @@
 
       <div class="section-head">
         <div>
-          <h2>Full Clip Scoreboard &amp; Trial-Reel Actuals</h2>
-          <p>Compare predicted IG/YT scores, QA scores, and actual post performance once trial reels go live.</p>
+          <h2>Predicted vs. Actual Scoreboard (${clips.length} clips)</h2>
+          <p>Log Trial Reel views, retention %, and shares to trigger automatic <strong>Promote to Main Page</strong> or <strong>Re-hook &amp; Retest</strong> flags.</p>
         </div>
         <select id="scoresSortSel" style="width:auto;min-width:210px;">
           <option value="ig_desc" ${state.scoresSort === "ig_desc" ? "selected" : ""}>Sort: Predicted IG</option>
@@ -733,27 +931,29 @@
         <table>
           <thead>
             <tr>
-              <th>#</th><th>Clip</th><th>Batch</th><th>Speaker</th><th>Pattern</th>
+              <th>#</th><th>Clip</th><th>Batch</th><th>Speaker</th>
               <th>Pred IG</th><th>Pred YT</th><th>QA</th><th>Status</th>
-              <th>Actual Views</th><th>Completion</th><th>Action</th>
+              <th>Views</th><th>Retention</th><th>Shares</th><th>Recommendation</th><th>Action</th>
             </tr>
           </thead>
           <tbody>
             ${sorted.map((c, idx) => {
               const p = c.actualPerformance || {};
+              const flag = getPerformanceFlag(c);
               return `
                 <tr>
                   <td class="mono text-muted">${idx + 1}</td>
                   <td class="mono"><strong>${esc(c.id)}</strong></td>
                   <td>${esc(c.batch)}</td>
                   <td>${esc(c.speaker)}</td>
-                  <td><span class="status-pill pill-neutral">${esc(c.pattern)}</span></td>
                   <td><span class="score-chip ${c.ig >= 85 ? "high" : c.ig >= 80 ? "mid" : ""}">${c.ig}</span></td>
                   <td class="mono">${c.yt}</td>
                   <td>${c.qaScore !== null && c.qaScore !== undefined ? `<span class="score-chip qa">${c.qaScore}</span>` : '<span class="text-muted">—</span>'}</td>
                   <td><span class="status-pill ${statusClass(c.status)}">${esc(c.status)}</span></td>
                   <td class="mono">${p.views !== null && p.views !== undefined ? fmtViews(p.views) : "—"}</td>
-                  <td class="mono">${p.completionPct !== null && p.completionPct !== undefined ? p.completionPct + "%" : "—"}</td>
+                  <td class="mono">${p.retentionPct !== null && p.retentionPct !== undefined ? p.retentionPct + "%" : "—"}</td>
+                  <td class="mono">${p.shares !== null && p.shares !== undefined ? p.shares : "—"}</td>
+                  <td>${flag ? `<span class="status-pill ${flag.pillClass}">${esc(flag.label)}</span>` : '<span class="text-muted">—</span>'}</td>
                   <td>
                     <button class="btn btn-ghost btn-xs" data-manage-clip="${esc(c.id)}" data-manage-tab="performance">Log Actuals</button>
                   </td>
@@ -818,7 +1018,6 @@
       `;
     }).join("");
 
-    // Filter unscanned
     const q = state.coverageSearch.trim().toLowerCase();
     let uList = unscanned.filter((e) => !q || (e.title + " " + e.id).toLowerCase().includes(q));
     if (state.coverageMode === "top_views") {
@@ -976,7 +1175,7 @@
     });
   }
 
-  // --- VIDEO PLAYER MODAL ---
+  // --- VIDEO PLAYER MODAL (WITH VERSION HISTORY + KADE HANDOFF) ---
   function openVideoModal(clipId, vidIdx = 0) {
     const c = getClip(clipId);
     if (!c || !c.videos || !c.videos.length) {
@@ -1016,16 +1215,77 @@
     });
 
     document.getElementById("videoMetaDetails").innerHTML = `
-      <div><span class="status-pill ${statusClass(v.status || c.status)}">${esc(v.status || c.status)}</span> ${v.qaScore ? `<span class="score-chip qa">QA ${v.qaScore}/100</span>` : ""}</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <span class="status-pill ${statusClass(v.status || c.status)}">${esc(v.status || c.status)}</span>
+        ${v.qaScore ? `<span class="score-chip qa">QA ${v.qaScore}/100</span>` : ""}
+        ${c.flag988 ? '<span class="status-pill pill-red">988 Lifeline</span>' : ""}
+      </div>
       <div><strong>Episode:</strong> <a href="${esc(c.episodeUrl)}" target="_blank" rel="noopener">${esc(c.episode)} ↗</a></div>
       <div><strong>Window:</strong> <a href="${esc(c.startLink)}" target="_blank" rel="noopener" class="mono">${esc(c.start)}–${esc(c.end)} (${v.durationSec || c.duration}s) ↗</a></div>
       <div><strong>Specs:</strong> <span class="mono">${esc(v.resolution || "1080x1920")} · ${fmtBytes(v.sizeBytes)}</span></div>
       <div><strong>Scores:</strong> Pred IG ${c.ig} · Pred YT ${c.yt} · ${esc(c.patternFull)}</div>
-      ${c.qaNote ? `<div><strong>QA Note:</strong> <span class="text-muted">${esc(c.qaNote)}</span></div>` : ""}
     `;
 
+    // Kade Handoff box inside Video Modal
+    const handoffEl = document.getElementById("videoHandoffBox");
+    if (isApproved(c)) {
+      handoffEl.classList.remove("hidden");
+      handoffEl.innerHTML = `
+        <div class="handoff-head">
+          <span class="handoff-title">Kade Handoff</span>
+          ${c.flag988 ? '<span class="status-pill pill-red">988 Included</span>' : ""}
+        </div>
+        <div class="handoff-actions">
+          ${(c.driveFiles || []).map((df) => `
+            <a href="${esc(df.url)}" target="_blank" rel="noopener" class="btn btn-secondary btn-xs">Open Drive (${esc(df.label)}) ↗</a>
+          `).join("")}
+          <button type="button" class="btn btn-primary btn-xs" data-copy-handoff="${esc(c.id)}">Copy Handoff Package</button>
+        </div>
+      `;
+    } else {
+      handoffEl.classList.add("hidden");
+      handoffEl.innerHTML = "";
+    }
+
+    // Version History Panel (v1 vs v2)
+    const vhEl = document.getElementById("videoVersionHistory");
+    const hist = c.versionHistory || [];
+    vhEl.innerHTML = `
+      <div class="vh-heading">Version History (${hist.length} ${hist.length === 1 ? "entry" : "entries"})</div>
+      ${hist.length ? `
+        <div class="vh-list">
+          ${hist.map((h) => {
+            const st = (h.status || "").toLowerCase();
+            const vhCls = st.includes("approved") ? "vh-approved" : st.includes("rejected") ? "vh-rejected" : "vh-in_qa";
+            const matchVidIdx = (c.videos || []).findIndex((vid) => vid.version === h.version);
+            return `
+              <div class="vh-item ${vhCls}">
+                <div class="vh-top">
+                  <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                    <strong class="mono">${esc(h.version)}</strong>
+                    <span class="status-pill ${statusClass(h.status)}">${esc(h.status)}</span>
+                    ${h.qaScore ? `<span class="score-chip qa">QA ${h.qaScore}/100</span>` : ""}
+                  </div>
+                  ${matchVidIdx >= 0 ? `<button class="btn btn-ghost btn-xs" data-vh-play="${matchVidIdx}">${matchVidIdx === state.activeVideoIdx ? "Playing" : "▶ Play"}</button>` : ""}
+                </div>
+                <div class="vh-reason">${esc(h.reason || h.note || "")}</div>
+                ${h.timestamp ? `<div class="vh-time">${esc(h.timestamp)}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+      ` : '<div class="text-muted" style="font-size:12px;">No prior versions recorded yet.</div>'}
+    `;
+
+    vhEl.querySelectorAll("[data-vh-play]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activeVideoIdx = Number(btn.dataset.vhPlay);
+        renderVideoModalContent();
+      });
+    });
+
     document.getElementById("videoModalActions").innerHTML = `
-      ${v.captionPath ? `<a href="${esc(v.captionPath)}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">View Captions (${esc(v.version)})</a>` : ""}
+      ${v.captionPath ? `<a href="${esc(v.captionPath)}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Captions (${esc(v.version)})</a>` : ""}
       <button class="btn btn-ghost btn-sm" id="vidManageBtn">Manage Assets</button>
       <button class="btn btn-danger-outline btn-sm" id="vidUnapproveBtn">Unapprove ${esc(v.version)}</button>
     `;
@@ -1038,6 +1298,83 @@
       closeModal("videoModal");
       openUnapproveModal(c.id, v.version);
     });
+  }
+
+  // --- PRIORITIZE ("RENDER NEXT") ---
+  async function handlePrioritize(clipId, btnEl) {
+    const c = getClip(clipId);
+    if (!c) return;
+    const nextPriority = !c.priority;
+    const timestamp = new Date().toISOString();
+
+    if (btnEl) btnEl.disabled = true;
+    c.priority = nextPriority;
+    c.prioritizedAt = nextPriority ? timestamp : null;
+    renderActiveSection();
+
+    try {
+      const res = await fetch(apiUrl("prioritize"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          clipId: c.id,
+          priority: nextPriority,
+          title: c.postTitle || c.hook,
+          batch: c.batch,
+          episode: c.episode
+        })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "HTTP " + res.status);
+      showToast(
+        nextPriority
+          ? "★ " + c.id + " flagged Render Next" + (data.webhookOk ? " · Editing Manager notified" : "")
+          : "Cleared Render Next priority on " + c.id
+      );
+    } catch {
+      showToast(
+        nextPriority
+          ? "★ " + c.id + " flagged Render Next (Local Preview Mode)"
+          : "Cleared Render Next priority on " + c.id
+      );
+    }
+  }
+
+  // --- INLINE TRIAL REEL PERFORMANCE SAVE ---
+  async function handleInlinePerfSubmit(form) {
+    const clipId = form.dataset.inlinePerf;
+    const c = getClip(clipId);
+    if (!c) return;
+
+    const getVal = (name) => form.querySelector(`[name="${name}"]`)?.value ?? "";
+    const numOrNull = (val) => (val === "" ? null : Number(val));
+    const postedDate = getVal("postedDate") || null;
+    const views = numOrNull(getVal("views"));
+    const retentionPct = numOrNull(getVal("retentionPct"));
+    const shares = numOrNull(getVal("shares"));
+
+    const actualPerformance = {
+      ...(c.actualPerformance || {}),
+      posted: Boolean(postedDate || views !== null),
+      postedDate,
+      views,
+      retentionPct,
+      shares
+    };
+    c.actualPerformance = actualPerformance;
+
+    try {
+      if (state.sync.configured) {
+        await callGithubSync({ action: "updateClipMetadata", clipId: c.id, patch: { actualPerformance } });
+        showToast("Saved performance for " + c.id + " & committed to GitHub");
+      } else {
+        showToast("Saved performance for " + c.id + " (Local Preview Mode)");
+      }
+      renderActiveSection();
+    } catch (err) {
+      showToast("Saved locally; GitHub sync error: " + err.message);
+      renderActiveSection();
+    }
   }
 
   // --- UNAPPROVE MODAL ---
@@ -1200,11 +1537,8 @@
 
       body.innerHTML = `
         <div id="assetActionFeedback" class="form-feedback hidden"></div>
-
         <div class="asset-slot">
-          <div class="asset-slot-head">
-            <div class="asset-slot-title">Video Files (assets/videos/)</div>
-          </div>
+          <div class="asset-slot-head"><div class="asset-slot-title">Video Files (assets/videos/)</div></div>
           ${videosHtml}
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;">
             <input id="upVideoVer" type="text" value="B1" placeholder="Version (e.g. B2)" style="width:110px;" />
@@ -1212,22 +1546,16 @@
             <button class="btn btn-secondary btn-sm" id="upVideoBtn">Upload / Replace MP4</button>
           </div>
         </div>
-
         <div class="asset-slot">
-          <div class="asset-slot-head">
-            <div class="asset-slot-title">Thumbnail Image (assets/thumbs/)</div>
-          </div>
+          <div class="asset-slot-head"><div class="asset-slot-title">Thumbnail Image (assets/thumbs/)</div></div>
           ${thumbHtml}
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;">
             <input id="upThumbFile" type="file" accept="image/png,image/jpeg,image/webp" style="flex:1;" />
             <button class="btn btn-secondary btn-sm" id="upThumbBtn">Upload / Replace Thumb</button>
           </div>
         </div>
-
         <div class="asset-slot">
-          <div class="asset-slot-head">
-            <div class="asset-slot-title">Captions File (.ass / .srt)</div>
-          </div>
+          <div class="asset-slot-head"><div class="asset-slot-title">Captions File (.ass / .srt)</div></div>
           ${capsHtml}
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;">
             <input id="upCapVer" type="text" value="B1" placeholder="Version" style="width:110px;" />
@@ -1257,15 +1585,7 @@
         try {
           const contentBase64 = await fileToBase64(file);
           if (state.sync.configured) {
-            const res = await callGithubSync({
-              action: "uploadAsset",
-              clipId: c.id,
-              assetType,
-              path: filePath,
-              contentBase64,
-              version: ver,
-              sizeBytes: file.size
-            });
+            const res = await callGithubSync({ action: "uploadAsset", clipId: c.id, assetType, path: filePath, contentBase64, version: ver, sizeBytes: file.size });
             if (res.clip) Object.assign(c, res.clip);
             setFb("ok", "Committed " + filePath + " to GitHub! Netlify will auto-deploy.");
           } else {
@@ -1278,7 +1598,7 @@
               c.captions = c.captions || [];
               c.captions.unshift({ version: ver, path: blobUrl, format: ext });
             }
-            setFb("warn", "Local Preview Mode: linked in-browser only. Deploy on Netlify with GITHUB_TOKEN + GITHUB_REPO to commit to GitHub.");
+            setFb("warn", "Local Preview Mode: linked in-browser only.");
           }
           renderActiveSection();
           renderAssetModalBody();
@@ -1403,7 +1723,7 @@
             fb.textContent = "Saved & committed to GitHub!";
           } else {
             fb.className = "form-feedback warn";
-            fb.textContent = "Saved in-browser (Local Preview Mode). Use Export clips.json or deploy on Netlify to persist to GitHub.";
+            fb.textContent = "Saved in-browser (Local Preview Mode).";
           }
           renderActiveSection();
         } catch (err) {
@@ -1413,11 +1733,19 @@
       });
     } else if (tab === "performance") {
       const p = c.actualPerformance || {};
+      const flag = getPerformanceFlag(c);
       body.innerHTML = `
         <form id="perfEditForm">
           <div id="perfFeedback" class="form-feedback hidden"></div>
-          <p class="modal-help">Log actual Trial Reel performance once Heston approves &amp; posts this clip.</p>
+          <p class="modal-help">
+            Predicted IG: <strong>${c.ig}</strong> · Predicted YT: <strong>${c.yt}</strong>
+            ${flag ? ` · Current Flag: <span class="status-pill ${flag.pillClass}">${esc(flag.label)}</span>` : ""}
+          </p>
           <div class="form-grid-2">
+            <div class="form-field">
+              <label for="pPostedDate">Posted Date</label>
+              <input id="pPostedDate" type="date" value="${esc(p.postedDate || "")}" />
+            </div>
             <div class="form-field">
               <label for="pPlatform">Platform</label>
               <select id="pPlatform">
@@ -1429,23 +1757,19 @@
             </div>
             <div class="form-field">
               <label for="pViews">Views</label>
-              <input id="pViews" type="number" min="0" value="${p.views ?? ""}" placeholder="e.g. 42500" />
+              <input id="pViews" type="number" min="0" value="${p.views ?? ""}" placeholder="e.g. 6400" />
             </div>
             <div class="form-field">
-              <label for="pLikes">Likes</label>
-              <input id="pLikes" type="number" min="0" value="${p.likes ?? ""}" />
+              <label for="pRetention">Retention %</label>
+              <input id="pRetention" type="number" min="0" max="200" step="0.1" value="${p.retentionPct ?? ""}" placeholder="e.g. 48.5" />
             </div>
             <div class="form-field">
               <label for="pShares">Shares</label>
               <input id="pShares" type="number" min="0" value="${p.shares ?? ""}" />
             </div>
             <div class="form-field">
-              <label for="pSaves">Saves</label>
-              <input id="pSaves" type="number" min="0" value="${p.saves ?? ""}" />
-            </div>
-            <div class="form-field">
-              <label for="pComp">Completion %</label>
-              <input id="pComp" type="number" min="0" max="200" step="0.1" value="${p.completionPct ?? ""}" />
+              <label for="pLikes">Likes</label>
+              <input id="pLikes" type="number" min="0" value="${p.likes ?? ""}" />
             </div>
           </div>
           <div class="form-field">
@@ -1465,17 +1789,17 @@
           const v = document.getElementById(id).value;
           return v === "" ? null : Number(v);
         };
+        const postedDate = document.getElementById("pPostedDate").value || null;
         const plat = document.getElementById("pPlatform").value || null;
         const actualPerformance = {
-          posted: Boolean(plat),
-          postedAt: plat ? (p.postedAt || new Date().toISOString()) : null,
+          posted: Boolean(postedDate || plat || num("pViews") !== null),
+          postedDate,
           platform: plat,
           views: num("pViews"),
-          likes: num("pLikes"),
+          retentionPct: num("pRetention"),
           shares: num("pShares"),
-          saves: num("pSaves"),
-          avgWatchSec: p.avgWatchSec ?? null,
-          completionPct: num("pComp"),
+          likes: num("pLikes"),
+          saves: p.saves ?? null,
           notes: document.getElementById("pNotes").value.trim()
         };
         c.actualPerformance = actualPerformance;
@@ -1489,6 +1813,7 @@
             fb.textContent = "Saved in-browser (Local Preview Mode).";
           }
           renderActiveSection();
+          renderAssetModalBody();
         } catch (err) {
           fb.className = "form-feedback err";
           fb.textContent = "Sync error: " + err.message;
@@ -1523,7 +1848,7 @@
         </div>
         <p class="modal-help" style="margin-bottom:8px;">
           ${state.sync.configured
-            ? "Connected to GitHub repo <code>" + esc(state.sync.repo) + "</code> (branch <code>" + esc(state.sync.branch) + "</code>). Asset uploads, metadata edits, and Unapprove actions commit directly and trigger Netlify auto-deploy."
+            ? "Connected to GitHub repo <code>" + esc(state.sync.repo) + "</code> (branch <code>" + esc(state.sync.branch) + "</code>). Asset uploads, metadata/performance edits, Render Next, and Unapprove commit directly and trigger Netlify auto-deploy."
             : "Running in local static preview mode (or Netlify env vars are not set yet). No secrets are ever stored in browser or repo files."}
         </p>
         <button class="btn btn-secondary btn-sm" id="recheckSyncBtn">Re-check Connection</button>
@@ -1627,11 +1952,39 @@
       }
     });
 
+    document.addEventListener("submit", (e) => {
+      const perfForm = e.target.closest("[data-inline-perf]");
+      if (perfForm) {
+        e.preventDefault();
+        handleInlinePerfSubmit(perfForm);
+      }
+    });
+
     document.addEventListener("click", (e) => {
       const playEl = e.target.closest("[data-play-clip]");
       if (playEl) {
         e.preventDefault();
         openVideoModal(playEl.dataset.playClip, Number(playEl.dataset.playIdx || 0));
+        return;
+      }
+      const priEl = e.target.closest("[data-prioritize-clip]");
+      if (priEl) {
+        e.preventDefault();
+        handlePrioritize(priEl.dataset.prioritizeClip, priEl);
+        return;
+      }
+      const handoffEl = e.target.closest("[data-copy-handoff]");
+      if (handoffEl) {
+        e.preventDefault();
+        const c = getClip(handoffEl.dataset.copyHandoff);
+        if (!c) return;
+        const txt = buildHandoffText(c);
+        const origLabel = handoffEl.textContent;
+        navigator.clipboard?.writeText(txt).then(() => {
+          handoffEl.textContent = "✓ Copied!";
+          setTimeout(() => { handoffEl.textContent = origLabel; }, 1800);
+          showToast("Copied Kade Handoff Package for " + c.id);
+        }).catch(() => showToast("Copy failed"));
         return;
       }
       const unappEl = e.target.closest("[data-unapprove-clip]");

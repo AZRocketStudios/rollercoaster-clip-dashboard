@@ -5,13 +5,13 @@
     "host": "Tyler Hall",
     "studio": "AZ Rocket Studios",
     "owner": "Heston Moyers",
-    "updatedAt": "2026-12-17T16:22:00-07:00",
+    "updatedAt": "2026-12-17T16:46:00-07:00",
     "driveFolderId": "1bPeTgL6X0_dQWF20U7JRsL8PlodEwECO",
     "driveFolderUrl": "https://drive.google.com/drive/folders/1bPeTgL6X0_dQWF20U7JRsL8PlodEwECO",
-    "policyNote": "0 clips posted. Clips only enter Kade's Approved Trial Reels Drive folder after Heston's explicit OK.",
+    "policyNote": "0 clips posted. Approved clips upload immediately to Kade's Approved Trial Reels Drive folder upon passing QA review.",
     "totalPosted": 0,
     "catalogTotal": 245,
-    "unscannedLongFormCount": 176
+    "unscannedLongFormCount": 165
   },
   "clips": [
     {
@@ -36,7 +36,7 @@
       "quote": "um, just that we live in a fallen world and, like, every single person that is alive will go through, like, hard things. And I don't always think that there's a why like, I don't necessarily think there's always this, like, reason why it had to happen but I do think that when these things happen, because they will, like, hard things will happen, I think that's when we need God the most.",
       "status": "Approved (In Drive)",
       "qaScore": 83,
-      "qaNote": "B3 APPROVED 83/100 (28.7s) & A4 APPROVED 80/100 (36.1s); both uploaded to Approved Trial Reels Drive folder.",
+      "qaNote": "B3 APPROVED 83/100 (28.7s) & A4 APPROVED 80/100 (36.1s); both uploaded to Kade's Approved Trial Reels Drive folder.",
       "edits": [
         "B01-01-B3.mp4",
         "B01-01-A4.mp4",
@@ -47,19 +47,11 @@
       "driveFiles": [
         {
           "label": "B3 (83/100)",
-          "url": "https://drive.google.com/file/d/1ch2sx29BKOYTFeUE_vW-q1lXCCm1NE4t/view?usp=drivesdk"
+          "url": "https://drive.google.com/file/d/1ch2sx29BKOYTFeUE_vW-q1lXCCm1NE4t/view"
         },
         {
           "label": "A4 (80/100)",
-          "url": "https://drive.google.com/file/d/1Uq0U6_CXYHUYTfmSwty1-JCcxoiFTypN/view?usp=drivesdk"
-        },
-        {
-          "label": "B2 (earlier)",
-          "url": "https://drive.google.com/file/d/1kHArQETKdXqKeTQegfj_72XXId3JyraL/view?usp=drivesdk"
-        },
-        {
-          "label": "A3 (earlier)",
-          "url": "https://drive.google.com/file/d/1qvpP3q9WDImFXbtA544zd4WI9EzZDOei/view?usp=drivesdk"
+          "url": "https://drive.google.com/file/d/1Uq0U6_CXYHUYTfmSwty1-JCcxoiFTypN/view"
         }
       ],
       "postTitle": "Not Everything Happens for a Reason — Annie Wright",
@@ -106,14 +98,13 @@
       ],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
       "versionHistory": [
@@ -131,7 +122,9 @@
           "note": "36.1s edit approved and uploaded to Approved Trial Reels Drive folder.",
           "timestamp": "2026-12-17T15:51:00-07:00"
         }
-      ]
+      ],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-02",
@@ -153,14 +146,19 @@
       "flag988": false,
       "hook": "He didn't change me by dying. He changed me by living.",
       "quote": "I love him so much and I've said this before, but I would tell him that like he changed my life, but it's not because of how he died. Like I'm not changed. He didn't change me because he died. He I'm changed because of how he lived and um, yeah, I just I learned so much from yeah, just getting to love him and being with him.",
-      "status": "Approved (On Box)",
+      "status": "Approved (In Drive)",
       "qaScore": 88,
-      "qaNote": "B1 APPROVED 88/100 (23.92s, -15.2 LUFS); holding on box pending batch OK.",
+      "qaNote": "B1 APPROVED 88/100 (23.92s, 1080x1920, -15.2 LUFS); uploaded to Kade's Approved Trial Reels Drive folder.",
       "edits": [
         "B01-02-B1.mp4",
         "B01-02-A.mp4"
       ],
-      "driveFiles": [],
+      "driveFiles": [
+        {
+          "label": "B1 (88/100)",
+          "url": "https://drive.google.com/file/d/1vscYNfApf1GEn7KPLtM5JOHyGSPt1nEp/view?usp=drivesdk"
+        }
+      ],
       "postTitle": "He Didn't Change Me by Dying. He Changed Me by Living.",
       "postDesc": "Loss doesn't get the final word on someone's legacy. Annie Wright opens up about how loving her husband Zach—and the way he lived—is what truly changed her life forever. From The Rollercoaster Podcast with Tyler Hall.",
       "postHashtags": "#RollercoasterPodcast #TylerHall #GriefAndLove #RememberingThem #WidowCommunity #HealingJourney #LoveNeverDies",
@@ -168,12 +166,12 @@
       "videos": [
         {
           "version": "B1",
-          "label": "B01-02-B1 (88/100 · Approved on Box)",
+          "label": "B01-02-B1 (88/100 · Approved in Drive)",
           "path": "assets/videos/b01-02-b1.mp4",
           "thumb": "assets/thumbs/b01-02-b1.png",
           "captionPath": "assets/captions/b01-02-b1.ass",
           "qaScore": 88,
-          "status": "Approved (On Box)",
+          "status": "Approved (In Drive)",
           "durationSec": 23.92,
           "sizeBytes": 12553145,
           "resolution": "1080x1920"
@@ -188,14 +186,13 @@
       ],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
       "versionHistory": [
@@ -203,10 +200,12 @@
           "version": "B1",
           "status": "approved",
           "qaScore": 88,
-          "note": "23.92s (-15.2 LUFS) edit approved; holding on box pending Heston's OK for Drive upload.",
+          "note": "23.92s (-15.2 LUFS) edit approved; uploaded to Kade's Approved Trial Reels Drive folder. for Drive upload.",
           "timestamp": "2026-12-17T16:04:00-07:00"
         }
-      ]
+      ],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-03",
@@ -243,17 +242,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-04",
@@ -290,17 +290,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-05",
@@ -322,14 +323,19 @@
       "flag988": false,
       "hook": "Don't avoid saying their name.",
       "quote": "I think a lot of people like don't want to bring him up because it'll make me sad, but I'm like, he's literally always on my mind. And it's okay if it makes me sad like he meant something to me and so if it makes me sad like that's just the reality but yeah I think like my biggest fear is that people don't talk about him.",
-      "status": "Approved (On Box)",
+      "status": "Approved (In Drive)",
       "qaScore": 91,
-      "qaNote": "B1 APPROVED 91/100 (20.02s); holding on box pending batch OK.",
+      "qaNote": "B1 APPROVED 91/100 (20.02s, 1080x1920); uploaded to Kade's Approved Trial Reels Drive folder.",
       "edits": [
         "B01-05-B1.mp4",
         "B01-05-A.mp4"
       ],
-      "driveFiles": [],
+      "driveFiles": [
+        {
+          "label": "B1 (91/100)",
+          "url": "https://drive.google.com/file/d/1bS4uEERNgQbABqos-8CbgfkDZxslYCtK/view?usp=drivesdk"
+        }
+      ],
       "postTitle": "Don't Avoid Saying Their Name — Annie Wright",
       "postDesc": "People stay quiet because they're afraid bringing up your loved one will make you sad. Annie Wright shares the truth: they're already on your mind—the biggest fear is that everyone else stops talking about them. From The Rollercoaster Podcast with Tyler Hall.",
       "postHashtags": "#RollercoasterPodcast #TylerHall #SayTheirName #GriefSupport #HowToSupportGrief #GriefAwareness #WidowLife",
@@ -337,12 +343,12 @@
       "videos": [
         {
           "version": "B1",
-          "label": "B01-05-B1 (91/100 · Approved on Box)",
+          "label": "B01-05-B1 (91/100 · Approved in Drive)",
           "path": "assets/videos/b01-05-b1.mp4",
           "thumb": "assets/thumbs/b01-05-b1.png",
           "captionPath": "assets/captions/b01-05-b1.ass",
           "qaScore": 91,
-          "status": "Approved (On Box)",
+          "status": "Approved (In Drive)",
           "durationSec": 20.03,
           "sizeBytes": 12192987,
           "resolution": "1080x1920"
@@ -357,14 +363,13 @@
       ],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
       "versionHistory": [
@@ -372,10 +377,12 @@
           "version": "B1",
           "status": "approved",
           "qaScore": 91,
-          "note": "20.02s edit approved; holding on box pending Heston's OK for Drive upload.",
+          "note": "20.02s edit approved; uploaded to Kade's Approved Trial Reels Drive folder. for Drive upload.",
           "timestamp": "2026-12-17T15:44:00-07:00"
         }
-      ]
+      ],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-06",
@@ -412,17 +419,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-07",
@@ -444,14 +452,19 @@
       "flag988": false,
       "hook": "Don't ask what I need. Just show up.",
       "quote": "But you're just at the point you don't care. You don't have the will to survive, live, function. So I care enough to tell them that I needed them. It's not their fault. It's not their fault I wasn't answering calls and Marco Polos and you just you just need to show up. Just show up. Don't ask what I need, just start doing.",
-      "status": "Approved (On Box)",
+      "status": "Approved (In Drive)",
       "qaScore": 86,
-      "qaNote": "B2 APPROVED 86/100 (28.03s, 1080x1920, -15.0 LUFS); holding on box pending Heston's batch OK. (B1 was rejected for duplicate Chloe in split-screen + 1-word captions.)",
+      "qaNote": "B2 APPROVED 86/100 (28.03s, 1080x1920, -15.0 LUFS); uploaded to Kade's Approved Trial Reels Drive folder. (B1 was rejected for duplicate Chloe in split-screen + 1-word captions.)",
       "edits": [
         "B01-07-B2.mp4",
         "B01-07-B1.mp4"
       ],
-      "driveFiles": [],
+      "driveFiles": [
+        {
+          "label": "B2 (86/100)",
+          "url": "https://drive.google.com/file/d/1X8sV2QrfLuWBbdP-xhMlCSdnmOPyobsx/view?usp=drivesdk"
+        }
+      ],
       "postTitle": "Don't Ask What I Need. Just Show Up.",
       "postDesc": "When you're barely holding on, you don't have the energy to ask for help or return calls. Chloe Wright explains why showing up without waiting to be asked means everything. From The Rollercoaster Podcast with Tyler Hall.",
       "postHashtags": "#RollercoasterPodcast #TylerHall #JustShowUp #GriefSupport #Friendship #MentalHealthAwareness #BeThere",
@@ -459,12 +472,12 @@
       "videos": [
         {
           "version": "B2",
-          "label": "B01-07-B2 (86/100 · Approved on Box)",
+          "label": "B01-07-B2 (86/100 · Approved in Drive)",
           "path": "assets/videos/b01-07-b2.mp4",
           "thumb": "assets/thumbs/b01-07-b2.png",
           "captionPath": "assets/captions/b01-07-b2.ass",
           "qaScore": 86,
-          "status": "Approved (On Box)",
+          "status": "Approved (In Drive)",
           "durationSec": 28.03,
           "sizeBytes": 19843202,
           "resolution": "1080x1920"
@@ -479,14 +492,13 @@
       ],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
       "versionHistory": [
@@ -501,10 +513,12 @@
           "version": "B2",
           "status": "approved",
           "qaScore": 86,
-          "note": "28.03s (-15.0 LUFS, 1080x1920) approved; holding on box pending Heston's batch OK.",
+          "note": "28.03s (-15.0 LUFS, 1080x1920) approved; uploaded to Kade's Approved Trial Reels Drive folder.",
           "timestamp": "2026-12-17T16:20:00-07:00"
         }
-      ]
+      ],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-08",
@@ -539,17 +553,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-09",
@@ -584,17 +599,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-10",
@@ -629,17 +645,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-11",
@@ -674,17 +691,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B01-12",
@@ -719,17 +737,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-01",
@@ -751,30 +770,73 @@
       "flag988": false,
       "hook": "Don't say 'let me know if you need anything.'",
       "quote": "So not disappearing and being present is the biggest thing. Don't try to fix them. Don't try to distract them by offering something that you think is going to make their situation any better, because it's not. Show up when they need you. Don't say, 'Let me know if you need anything,' because I can promise you they're not.",
-      "status": "Queued (80+)",
-      "qaScore": null,
-      "qaNote": "Queued for Clip Editor (Batch 02).",
-      "edits": [],
-      "driveFiles": [],
+      "status": "Approved (In Drive)",
+      "qaScore": 90,
+      "qaNote": "B2 APPROVED 90/100 (24.82s, 1080x1920, -15.1 LUFS); uploaded to Kade's Approved Trial Reels Drive folder. (B1 rejected: caption line 'THEIR SITUATION ANY BETTER' overflowed left edge.)",
+      "edits": [
+        "B02-01-B2.mp4",
+        "B02-01-B1.mp4"
+      ],
+      "driveFiles": [
+        {
+          "label": "B2 (90/100)",
+          "url": "https://drive.google.com/file/d/1QZUk4MK-BywAvJa4-liTpiJouTcGF2Ni/view?usp=drivesdk"
+        }
+      ],
       "postTitle": "Don't Say \"Let Me Know If You Need Anything\" — Amber Shoemake",
       "postDesc": "Don't disappear, don't try to fix it, and don't put the burden on a grieving person to ask. Amber Shoemake shares what real presence looks like when someone's world falls apart. From The Rollercoaster Podcast with Tyler Hall.",
       "postHashtags": "#RollercoasterPodcast #TylerHall #HowToHelpGrief #GriefSupport #ShowUp #WidowAndChildLoss #Compassion",
-      "thumbnail": null,
-      "videos": [],
-      "captions": [],
+      "thumbnail": "assets/thumbs/b02-01-b2.png",
+      "videos": [
+        {
+          "version": "B2",
+          "label": "B02-01-B2 (90/100 · Approved in Drive)",
+          "path": "assets/videos/b02-01-b2.mp4",
+          "thumb": "assets/thumbs/b02-01-b2.png",
+          "captionPath": "assets/captions/b02-01-b2.ass",
+          "qaScore": 90,
+          "status": "Approved (In Drive)",
+          "durationSec": 24.82,
+          "sizeBytes": 17815255,
+          "resolution": "1080x1920"
+        }
+      ],
+      "captions": [
+        {
+          "version": "B2",
+          "path": "assets/captions/b02-01-b2.ass",
+          "format": "ass"
+        }
+      ],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [
+        {
+          "version": "B1",
+          "status": "rejected",
+          "qaScore": null,
+          "reason": "Caption line 'THEIR SITUATION ANY BETTER' overflowed left edge",
+          "timestamp": "2026-12-17T16:40:00-07:00"
+        },
+        {
+          "version": "B2",
+          "status": "approved",
+          "qaScore": 90,
+          "note": "24.82s (-15.1 LUFS, 1080x1920) approved and uploaded to Kade's Approved Trial Reels Drive folder.",
+          "timestamp": "2026-12-17T16:45:00-07:00"
+        }
+      ],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-02",
@@ -796,30 +858,65 @@
       "flag988": true,
       "hook": "Life is not better without you in it. You need to stay.",
       "quote": "But I promise you that everybody that cares about you would rather see you every day and be there for you than to go one second without you. That you will be missed and you will be grieved and wanted, and that life is not better without you in it. That you need to stay, and that you matter.",
-      "status": "Queued (80+)",
-      "qaScore": null,
-      "qaNote": "Queued for Clip Editor (Batch 02).",
-      "edits": [],
-      "driveFiles": [],
+      "status": "Approved (In Drive)",
+      "qaScore": 90,
+      "qaNote": "B1 APPROVED 90/100 (26.36s, 1080x1920, -14.9 LUFS, 988 pill included); uploaded to Kade's Approved Trial Reels Drive folder.",
+      "edits": [
+        "B02-02-B1.mp4"
+      ],
+      "driveFiles": [
+        {
+          "label": "B1 (90/100)",
+          "url": "https://drive.google.com/file/d/1EtGZhm9D4sZ9cUIOJLjURviavyqfFk9o/view?usp=drivesdk"
+        }
+      ],
       "postTitle": "Life Is Not Better Without You in It. You Need to Stay.",
       "postDesc": "Britt Del Toro speaks straight to anyone believing the lie that people would be better off without them: you are wanted, you will be missed, and you need to stay. From The Rollercoaster Podcast with Tyler Hall. If you or someone you love is struggling, please call or text 988 to reach the Suicide & Crisis Lifeline (free, confidential, 24/7).",
       "postHashtags": "#RollercoasterPodcast #TylerHall #YouNeedToStay #988Lifeline #SuicidePrevention #MentalHealthAwareness #YouMatter",
-      "thumbnail": null,
-      "videos": [],
-      "captions": [],
+      "thumbnail": "assets/thumbs/b02-02-b1.png",
+      "videos": [
+        {
+          "version": "B1",
+          "label": "B02-02-B1 (90/100 · Approved in Drive)",
+          "path": "assets/videos/b02-02-b1.mp4",
+          "thumb": "assets/thumbs/b02-02-b1.png",
+          "captionPath": "assets/captions/b02-02-b1.ass",
+          "qaScore": 90,
+          "status": "Approved (In Drive)",
+          "durationSec": 26.36,
+          "sizeBytes": 17090655,
+          "resolution": "1080x1920"
+        }
+      ],
+      "captions": [
+        {
+          "version": "B1",
+          "path": "assets/captions/b02-02-b1.ass",
+          "format": "ass"
+        }
+      ],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [
+        {
+          "version": "B1",
+          "status": "approved",
+          "qaScore": 90,
+          "note": "26.36s (-14.9 LUFS, 1080x1920, 988 pill included) approved and uploaded to Kade's Approved Trial Reels Drive folder.",
+          "timestamp": "2026-12-17T16:38:00-07:00"
+        }
+      ],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-03",
@@ -854,17 +951,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-04",
@@ -899,17 +997,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-05",
@@ -944,17 +1043,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-06",
@@ -989,17 +1089,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-07",
@@ -1034,17 +1135,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-08",
@@ -1079,17 +1181,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-09",
@@ -1124,17 +1227,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B02-10",
@@ -1169,17 +1273,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-01",
@@ -1214,17 +1319,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-02",
@@ -1259,17 +1365,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-03",
@@ -1304,17 +1411,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-04",
@@ -1349,17 +1457,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-05",
@@ -1394,17 +1503,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-06",
@@ -1439,17 +1549,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-07",
@@ -1484,17 +1595,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-08",
@@ -1529,17 +1641,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-09",
@@ -1574,17 +1687,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B03-10",
@@ -1619,17 +1733,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-01",
@@ -1664,17 +1779,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-02",
@@ -1709,17 +1825,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-03",
@@ -1754,17 +1871,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-04",
@@ -1799,17 +1917,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-05",
@@ -1844,17 +1963,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-06",
@@ -1889,17 +2009,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-07",
@@ -1934,17 +2055,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-08",
@@ -1979,17 +2101,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B04-09",
@@ -2024,17 +2147,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-01",
@@ -2069,17 +2193,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-02",
@@ -2114,17 +2239,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-03",
@@ -2159,17 +2285,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-04",
@@ -2204,17 +2331,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-05",
@@ -2249,17 +2377,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-06",
@@ -2294,17 +2423,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-07",
@@ -2339,17 +2469,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-08",
@@ -2384,17 +2515,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-09",
@@ -2429,17 +2561,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B05-10",
@@ -2474,17 +2607,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-01",
@@ -2519,17 +2653,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-02",
@@ -2564,17 +2699,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-03",
@@ -2609,17 +2745,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-04",
@@ -2654,17 +2791,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-05",
@@ -2699,17 +2837,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-06",
@@ -2744,17 +2883,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-07",
@@ -2789,17 +2929,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-08",
@@ -2834,17 +2975,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-09",
@@ -2879,17 +3021,18 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
         "notes": ""
       },
-      "versionHistory": []
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
     },
     {
       "id": "B06-10",
@@ -2924,14 +3067,1395 @@
       "captions": [],
       "actualPerformance": {
         "posted": false,
-        "postedAt": null,
+        "postedDate": null,
         "platform": null,
         "views": null,
-        "likes": null,
+        "retentionPct": null,
         "shares": null,
+        "likes": null,
         "saves": null,
-        "avgWatchSec": null,
-        "completionPct": null,
+        "notes": ""
+      },
+      "versionHistory": [],
+      "priority": false,
+      "prioritizedAt": null
+    },
+    {
+      "id": "B07-01",
+      "batch": "Batch 07",
+      "episodeId": "F_2KFjet09k",
+      "episode": "My Husband Didn't Die of a Heart Attack, He Died from Something Much Worse...",
+      "episodeUrl": "https://www.youtube.com/watch?v=F_2KFjet09k",
+      "startLink": "https://www.youtube.com/watch?v=F_2KFjet09k&t=2651s",
+      "speaker": "Adriana Sansam",
+      "start": "44:11.7",
+      "end": "44:41.5",
+      "startSec": 2652,
+      "endSec": 2682,
+      "duration": 29.8,
+      "ig": 91,
+      "yt": 76,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "To every dad carrying it all alone: your wife would rather help you than bury you.",
+      "quote": "I feel like that's a big thing with men that have families, wives and children—they feel like they have to do it all. They have to be the provider. They have to do all these things for their wife and their children. But it's okay to ask for help. And your partner would rather have you here—and helping you, supporting you, doing all these things with you and for you—than having to do it all by themselves.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "To every dad carrying it all alone: your wife would rather help you than bury you.",
+      "postDesc": "Adriana Sansam speaks straight to husbands and fathers who feel like they have to carry every burden in silence—and why asking for help is an act of love for your family.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#fatherhood #mensmentalhealth #marriage #grief #askforhelp #dadlife #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-02",
+      "batch": "Batch 07",
+      "episodeId": "F_2KFjet09k",
+      "episode": "My Husband Didn't Die of a Heart Attack, He Died from Something Much Worse...",
+      "episodeUrl": "https://www.youtube.com/watch?v=F_2KFjet09k",
+      "startLink": "https://www.youtube.com/watch?v=F_2KFjet09k&t=2751s",
+      "speaker": "Adriana Sansam",
+      "start": "45:51.1",
+      "end": "46:26.6",
+      "startSec": 2751,
+      "endSec": 2787,
+      "duration": 35.5,
+      "ig": 90,
+      "yt": 84,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "My kids will never remember a time when their dad was alive.",
+      "quote": "Your kids deserve to have a dad there. It's not fair that my kids have to watch other kids with their dads and they don't ever get to experience that—because they won't. They will not remember a time where their dad was alive. I have pictures and videos, but they don't remember that. And that is a pain that no one can ever take from them, and they have to live with that.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "My kids will never remember a time when their dad was alive.",
+      "postDesc": "A raw reminder from Adriana Sansam about what kids really need: your presence. Don't let pride or silence rob your children of their dad.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#fatherhood #grief #widowhood #parenting #kidsneeddads #mentalhealth #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-03",
+      "batch": "Batch 07",
+      "episodeId": "e02WF2EAPEc",
+      "episode": "He Thought it Was Allergies - Now My Husband is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=e02WF2EAPEc",
+      "startLink": "https://www.youtube.com/watch?v=e02WF2EAPEc&t=2984s",
+      "speaker": "Ashley Leatham",
+      "start": "49:44.4",
+      "end": "50:12.8",
+      "startSec": 2984,
+      "endSec": 3013,
+      "duration": 28.4,
+      "ig": 89,
+      "yt": 82,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": false,
+      "hook": "People say the diagnosis is the worst moment. I would have been his caregiver forever if he lived.",
+      "quote": "A lot of people say that the moment your life changes is with a diagnosis and that's the worst moment—but I would have lived with a diagnosis, I would have lived with my husband being his caregiver for the rest of my life if that meant that he lived. But my husband died on December 19th, 2024. He had just turned 39 years old.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "People say the diagnosis is the worst moment. I would have been his caregiver forever.",
+      "postDesc": "Ashley Leatham pushes back on the idea that a diagnosis is the hardest day—because she would have gladly stayed a caregiver forever if it meant keeping her husband alive.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#grief #widowhood #caregiver #marriage #loss #perspective #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-04",
+      "batch": "Batch 07",
+      "episodeId": "S-D6vhXsWiA",
+      "episode": "I Thought It Was Love. It Was 18 Years of Abuse. | Lyndsey Hackford",
+      "episodeUrl": "https://www.youtube.com/watch?v=S-D6vhXsWiA",
+      "startLink": "https://www.youtube.com/watch?v=S-D6vhXsWiA&t=2092s",
+      "speaker": "Lyndsey Hackford",
+      "start": "34:52.4",
+      "end": "35:27.0",
+      "startSec": 2092,
+      "endSec": 2127,
+      "duration": 34.6,
+      "ig": 88,
+      "yt": 72,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": false,
+      "hook": "Choosing yourself is not selfish. Boundaries are for you, not for someone to put on you.",
+      "quote": "I feel like the best thing I can say is get yourself away from the people that make you question your own thoughts. Because your own thoughts are valid, your own thoughts are fair. What you think and feel matters. Choosing yourself is not selfish. If someone sets a boundary and it's a boundary for you, not a boundary for them, that is a red flag and that is an issue. Boundaries are for yourself, not for someone to put on you... and it's worth the fight.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Choosing yourself is not selfish. Boundaries are for you.",
+      "postDesc": "After surviving 18 years of abuse, Lyndsey Hackford shares why stepping away from people who make you doubt your own reality is the beginning of healing.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#boundaries #healing #abuserecovery #selfworth #mentalhealth #trauma #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-05",
+      "batch": "Batch 07",
+      "episodeId": "F_2KFjet09k",
+      "episode": "My Husband Didn't Die of a Heart Attack, He Died from Something Much Worse...",
+      "episodeUrl": "https://www.youtube.com/watch?v=F_2KFjet09k",
+      "startLink": "https://www.youtube.com/watch?v=F_2KFjet09k&t=1193s",
+      "speaker": "Adriana Sansam",
+      "start": "19:53.5",
+      "end": "20:29.0",
+      "startSec": 1194,
+      "endSec": 1229,
+      "duration": 35.5,
+      "ig": 87,
+      "yt": 78,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "How I explained my husband's overdose to our 5-year-old daughter.",
+      "quote": "I said, 'Daddy took medication that wasn't meant for him. It was not meant for him. He took too much of it, and that is ultimately what stopped his body from working. Now, his brain was telling him that he needed this medication and that he needed more of it. He didn't want to die. He just wanted to feel better.'",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "How I explained my husband's overdose to our 5-year-old daughter.",
+      "postDesc": "Adriana Sansam shares the honest, gentle words she used to tell her 5-year-old daughter what happened to her dad—without shame and without hiding the truth.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#parenting #grief #overdoseawareness #addiction #childgrief #honestparenting #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-06",
+      "batch": "Batch 07",
+      "episodeId": "e02WF2EAPEc",
+      "episode": "He Thought it Was Allergies - Now My Husband is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=e02WF2EAPEc",
+      "startLink": "https://www.youtube.com/watch?v=e02WF2EAPEc&t=3286s",
+      "speaker": "Ashley Leatham",
+      "start": "54:46.9",
+      "end": "55:14.6",
+      "startSec": 3287,
+      "endSec": 3315,
+      "duration": 27.7,
+      "ig": 87,
+      "yt": 70,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": false,
+      "hook": "I am blessed to grieve—because it means I loved so deeply.",
+      "quote": "I am blessed to grieve because I loved so deeply. So when I have those hard moments, I remember why it hurts so darn much. It's because I loved so incredibly deeply—and every day is a struggle.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "I am blessed to grieve—because it means I loved so deeply.",
+      "postDesc": "When the sharpest waves of grief hit, Ashley Leatham reminds herself why it hurts so much: deep grief is the echo of deep love.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#grief #love #widowhood #healing #griefquotes #gratitude #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-07",
+      "batch": "Batch 07",
+      "episodeId": "e02WF2EAPEc",
+      "episode": "He Thought it Was Allergies - Now My Husband is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=e02WF2EAPEc",
+      "startLink": "https://www.youtube.com/watch?v=e02WF2EAPEc&t=3402s",
+      "speaker": "Ashley Leatham",
+      "start": "56:42.5",
+      "end": "57:12.9",
+      "startSec": 3403,
+      "endSec": 3433,
+      "duration": 30.4,
+      "ig": 85,
+      "yt": 74,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": true,
+      "hook": "If it wasn't for my kids, I would have gone with him. They're why I chose to stay.",
+      "quote": "My husband and I used to joke that when we got older, lived a very long life, that we would have 'The Notebook' ending—we would just go together. And if it wasn't for my kids, I know I would have gone with him. But it's my kids that keep me going, so it was finding that purpose. And I chose to be a present mom.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "If it wasn't for my kids, I would have gone with him. They're why I chose to stay.",
+      "postDesc": "Ashley Leatham opens up about the darkest stretch after losing her husband—and how her children anchored her reason to keep going.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#grief #widowhood #motherhood #choosetostay #mentalhealth #988lifeline #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-08",
+      "batch": "Batch 07",
+      "episodeId": "S-D6vhXsWiA",
+      "episode": "I Thought It Was Love. It Was 18 Years of Abuse. | Lyndsey Hackford",
+      "episodeUrl": "https://www.youtube.com/watch?v=S-D6vhXsWiA",
+      "startLink": "https://www.youtube.com/watch?v=S-D6vhXsWiA&t=2044s",
+      "speaker": "Lyndsey Hackford",
+      "start": "34:04.4",
+      "end": "34:37.3",
+      "startSec": 2044,
+      "endSec": 2077,
+      "duration": 32.9,
+      "ig": 85,
+      "yt": 68,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": false,
+      "hook": "Staying is hard. Leaving is also hard. But the life on the other side is worth it.",
+      "quote": "I think it's hard because living it is so hard, but leaving is also hard—and it's a different kind of hard. It takes a long time to find yourself and find your voice and have the things that you've been scared to do not be scary anymore. But what I can say is if I could bottle up the emotion and what I feel now in my day-to-day life with my husband and my kids, I never thought life like this was possible.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Staying is hard. Leaving is also hard. The life on the other side is worth it.",
+      "postDesc": "Lyndsey Hackford speaks to anyone trapped in a painful relationship: both paths are hard, but only one leads to finding yourself again.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#healing #leavingabuse #courage #selfdiscovery #relationships #mentalhealth #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-09",
+      "batch": "Batch 07",
+      "episodeId": "17LjHmXvJ1E",
+      "episode": "I Was Getting Ready When My Worst Nightmare Came True...",
+      "episodeUrl": "https://www.youtube.com/watch?v=17LjHmXvJ1E",
+      "startLink": "https://www.youtube.com/watch?v=17LjHmXvJ1E&t=1597s",
+      "speaker": "Mya Ludwig",
+      "start": "26:37.4",
+      "end": "26:57.1",
+      "startSec": 1597,
+      "endSec": 1617,
+      "duration": 19.7,
+      "ig": 83,
+      "yt": 64,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": false,
+      "hook": "Halfway through chemo, here's how I get through the darkest days.",
+      "quote": "But for me, it's just finding that one little thing that's going to make you smile, that one little thing that's going to make you happy. Maybe you had a good lunch, maybe you had something—just find something that sparks that joy, and then try that again the next day. Try that again the next day, and just keep going and going.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Halfway through chemo, here's how I get through the darkest days.",
+      "postDesc": "In the middle of chemotherapy, Mya Ludwig shares the simple habit keeping her grounded: searching for one small thing each day that still makes you smile.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#cancerjourney #chemo #hope #resilience #gratitude #healing #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B07-10",
+      "batch": "Batch 07",
+      "episodeId": "F_2KFjet09k",
+      "episode": "My Husband Didn't Die of a Heart Attack, He Died from Something Much Worse...",
+      "episodeUrl": "https://www.youtube.com/watch?v=F_2KFjet09k",
+      "startLink": "https://www.youtube.com/watch?v=F_2KFjet09k&t=2321s",
+      "speaker": "Adriana Sansam",
+      "start": "38:41.3",
+      "end": "39:06.1",
+      "startSec": 2321,
+      "endSec": 2346,
+      "duration": 24.8,
+      "ig": 82,
+      "yt": 62,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": false,
+      "hook": "Silence is what makes addiction and mental health so deadly.",
+      "quote": "And I think that's why it's so important to talk about what you're going through, and to make these topics not as uncomfortable as they are when we bring them up. I think we need to talk about addiction and we need to talk about mental health and we need to talk about all of that so that people don't struggle with the loneliness of it.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 07 80+ pick; queued behind Batch 06.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Silence is what makes addiction and mental health so deadly.",
+      "postDesc": "Adriana Sansam on why normalizing uncomfortable conversations about addiction and mental health can literally save lives.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#addictionawareness #mentalhealth #breakthesilence #recovery #community #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-01",
+      "batch": "Batch 08",
+      "episodeId": "2neqS429jW8",
+      "episode": "We Were About to Get Married, Now My Fiancée Is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=2neqS429jW8",
+      "startLink": "https://www.youtube.com/watch?v=2neqS429jW8&t=2008s",
+      "speaker": "Tyler Hall",
+      "start": "33:28.8",
+      "end": "33:56.3",
+      "startSec": 2009,
+      "endSec": 2036,
+      "duration": 27.5,
+      "ig": 91,
+      "yt": 84,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": true,
+      "hook": "Suicide doesn't end the pain. It transfers it all onto the people who love you.",
+      "quote": "The next oldest son, his brother, got up and he just said, 'Man, if you could just see this room right now. And if you only knew that suicide wasn't going to end the pain—it was just going to transfer it all onto us. I'm not sure you would have done it, you know?'",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Suicide doesn't end the pain. It transfers it all onto the people who love you.",
+      "postDesc": "Tyler Hall shares the words a grieving brother spoke at a funeral that stopped an entire room in its tracks.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#suicideprevention #mentalhealth #grief #youmatter #988lifeline #hope #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-02",
+      "batch": "Batch 08",
+      "episodeId": "2neqS429jW8",
+      "episode": "We Were About to Get Married, Now My Fiancée Is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=2neqS429jW8",
+      "startLink": "https://www.youtube.com/watch?v=2neqS429jW8&t=2132s",
+      "speaker": "Baylee Barnes",
+      "start": "35:32.5",
+      "end": "36:08.3",
+      "startSec": 2133,
+      "endSec": 2168,
+      "duration": 35.8,
+      "ig": 89,
+      "yt": 76,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": true,
+      "hook": "Men think they have to hold it together for everyone. Please—just talk.",
+      "quote": "Men feel like they have to be the protector of all. They have to be able to have it together all the time. And so that means that they don't have time nor do they feel like they have the ability to voice how they feel. That is so far from true. Just talk.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Men think they have to hold it together for everyone. Please—just talk.",
+      "postDesc": "After losing her fiancé, Baylee Barnes pleads with men to drop the pressure of being invincible and let someone in before it's too late.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#mensmentalhealth #suicideprevention #grief #justtalk #988lifeline #mentalhealth #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-03",
+      "batch": "Batch 08",
+      "episodeId": "NXehEpppt5A",
+      "episode": "My Parents Horrifying Screams Still Haunt Me to This Day",
+      "episodeUrl": "https://www.youtube.com/watch?v=NXehEpppt5A",
+      "startLink": "https://www.youtube.com/watch?v=NXehEpppt5A&t=2388s",
+      "speaker": "Joe Sharp",
+      "start": "39:48.0",
+      "end": "40:18.5",
+      "startSec": 2388,
+      "endSec": 2419,
+      "duration": 30.5,
+      "ig": 88,
+      "yt": 78,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": true,
+      "hook": "The person making everyone laugh might be struggling the most.",
+      "quote": "It's the reality of a lot of people that choose and die by suicide—is that it might not look like it on the outside. The person that is making everyone laugh or seems to always be smiling might be struggling the most.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "The person making everyone laugh might be struggling the most.",
+      "postDesc": "Joe Sharp reflects on losing his brother and why pain doesn't always look like sadness on the outside.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#mentalhealthawareness #checkonyourfriends #suicideprevention #grief #988lifeline #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-04",
+      "batch": "Batch 08",
+      "episodeId": "2neqS429jW8",
+      "episode": "We Were About to Get Married, Now My Fiancée Is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=2neqS429jW8",
+      "startLink": "https://www.youtube.com/watch?v=2neqS429jW8&t=1822s",
+      "speaker": "Baylee Barnes",
+      "start": "30:22.7",
+      "end": "30:57.4",
+      "startSec": 1823,
+      "endSec": 1857,
+      "duration": 34.7,
+      "ig": 88,
+      "yt": 72,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": false,
+      "hook": "What NOT to say to someone who just lost a loved one.",
+      "quote": "The things that don't help are the constant questioning of what happened, why didn't you see it, what did we miss. Telling me 'I'm sorry' every day—it just brings it back up. Like I already know everyone's sorry, but nothing can change it. You can just be a listening voice at this point.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "What NOT to say to someone who just lost a loved one.",
+      "postDesc": "Baylee Barnes explains why endless questions about 'what happened' and 'what did we miss' reopen wounds for someone in fresh grief—and what actually helps instead.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#griefsupport #grief #empathy #loss #widowhood #mentalhealth #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-05",
+      "batch": "Batch 08",
+      "episodeId": "NXehEpppt5A",
+      "episode": "My Parents Horrifying Screams Still Haunt Me to This Day",
+      "episodeUrl": "https://www.youtube.com/watch?v=NXehEpppt5A",
+      "startLink": "https://www.youtube.com/watch?v=NXehEpppt5A&t=2669s",
+      "speaker": "Joe Sharp",
+      "start": "44:29.2",
+      "end": "44:58.2",
+      "startSec": 2669,
+      "endSec": 2698,
+      "duration": 29,
+      "ig": 87,
+      "yt": 76,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": true,
+      "hook": "I wish my 16-year-old brother knew how deeply he was loved. You're worth staying.",
+      "quote": "You're worth it. I wish my little brother knew how we loved him—how much everyone loved him, even with mistakes, even with his struggle. He is loved, and you are loved. You're worth it, so keep fighting.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "I wish my 16-year-old brother knew how deeply he was loved. You're worth staying.",
+      "postDesc": "Joe Sharp's heartfelt message to anyone feeling like a burden or thinking they've made too many mistakes: you are loved, and you are worth staying.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#youareworthit #suicideprevention #mentalhealth #grief #988lifeline #hope #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-06",
+      "batch": "Batch 08",
+      "episodeId": "kzsdsjSHawM",
+      "episode": "We Had the Perfect Life, Then I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=kzsdsjSHawM",
+      "startLink": "https://www.youtube.com/watch?v=kzsdsjSHawM&t=1771s",
+      "speaker": "Tyler Hall",
+      "start": "29:31.8",
+      "end": "29:59.3",
+      "startSec": 1772,
+      "endSec": 1799,
+      "duration": 27.5,
+      "ig": 86,
+      "yt": 70,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "To masculine men: if you want better relationships, take care of yourself first.",
+      "quote": "To you masculine men out there, it's like, dude, you want to have better relationships? Take care of your own relationship with yourself first. You want to have a better financial situation? Go take care of yourself first. Put yourself in a position foundationally as a man to downstream be able to have impact on the others in your life.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "To masculine men: if you want better relationships, take care of yourself first.",
+      "postDesc": "Tyler Hall breaks down why strong leadership in marriage and fatherhood starts with taking honest care of your own mental and emotional health.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#masculinity #mensmentalhealth #relationships #fatherhood #selfwork #tylerhall #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-07",
+      "batch": "Batch 08",
+      "episodeId": "NXehEpppt5A",
+      "episode": "My Parents Horrifying Screams Still Haunt Me to This Day",
+      "episodeUrl": "https://www.youtube.com/watch?v=NXehEpppt5A",
+      "startLink": "https://www.youtube.com/watch?v=NXehEpppt5A&t=2543s",
+      "speaker": "Jake Sharp",
+      "start": "42:23.1",
+      "end": "42:51.0",
+      "startSec": 2543,
+      "endSec": 2571,
+      "duration": 27.9,
+      "ig": 86,
+      "yt": 74,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": true,
+      "hook": "Check in on your friend who's always the life of the party.",
+      "quote": "The struggle can look like the laughter, the jokes, the fun—but when they're by themselves, they're in darkness, they're in pain. I know that's what it was for Sam, and it is for so many others that even his best friends didn't know the extent of it. So go out of your way to check in with the people that are the life of the party.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Check in on your friend who's always the life of the party.",
+      "postDesc": "Jake Sharp opens up about how laughter and jokes can mask deep darkness when someone goes home alone.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#checkonyourfriends #mentalhealth #suicideprevention #brotherhood #988lifeline #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-08",
+      "batch": "Batch 08",
+      "episodeId": "kzsdsjSHawM",
+      "episode": "We Had the Perfect Life, Then I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=kzsdsjSHawM",
+      "startLink": "https://www.youtube.com/watch?v=kzsdsjSHawM&t=2824s",
+      "speaker": "Tyler Hall",
+      "start": "47:04.1",
+      "end": "47:28.5",
+      "startSec": 2824,
+      "endSec": 2849,
+      "duration": 24.4,
+      "ig": 85,
+      "yt": 68,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "Most men don't have one friend they can call in their darkest hour.",
+      "quote": "And there's been studies that have surveyed men about things like, 'How many of you have a best friend? Or how many of you have somebody that you feel like you can call?' And the data is staggering around this—like most men are totally lonely. Like they don't have one other good man that they could pick up the phone and call when they're in their darkest hour.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Most men don't have one friend they can call in their darkest hour.",
+      "postDesc": "Tyler Hall highlights the male loneliness crisis—and why building real brotherhood before crisis hits matters more than ever.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#mensmentalhealth #brotherhood #maleloneliness #friendship #community #tylerhall #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-09",
+      "batch": "Batch 08",
+      "episodeId": "2neqS429jW8",
+      "episode": "We Were About to Get Married, Now My Fiancée Is Dead",
+      "episodeUrl": "https://www.youtube.com/watch?v=2neqS429jW8",
+      "startLink": "https://www.youtube.com/watch?v=2neqS429jW8&t=1891s",
+      "speaker": "Baylee Barnes",
+      "start": "31:31.3",
+      "end": "32:06.9",
+      "startSec": 1891,
+      "endSec": 1927,
+      "duration": 35.6,
+      "ig": 84,
+      "yt": 66,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": true,
+      "hook": "Don't know what to say to a grieving friend? Hand them a note with four words.",
+      "quote": "But one thing I can say is going forward, if you want to be somebody to support someone after a suicide from an immediate person—just write them a note and say 'I'm here for you' and just hand it to them. Just so they know that you are not alone, and that somebody is thinking about you, and that you aren't truly alone even though nobody is saying anything to you.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Don't know what to say to a grieving friend? Hand them a note with four words.",
+      "postDesc": "Baylee Barnes shares the simplest, most meaningful way to show up for someone grieving after suicide when words feel impossible.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#griefsupport #suicideprevention #empathy #grief #988lifeline #showingup #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B08-10",
+      "batch": "Batch 08",
+      "episodeId": "kzsdsjSHawM",
+      "episode": "We Had the Perfect Life, Then I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=kzsdsjSHawM",
+      "startLink": "https://www.youtube.com/watch?v=kzsdsjSHawM&t=1732s",
+      "speaker": "Tyler Hall",
+      "start": "28:52.1",
+      "end": "29:13.5",
+      "startSec": 1732,
+      "endSec": 1754,
+      "duration": 21.4,
+      "ig": 83,
+      "yt": 68,
+      "pattern": "P8",
+      "patternFull": "P8 Faith / spiritual belief",
+      "flag988": false,
+      "hook": "Why men of God have an unfair advantage.",
+      "quote": "It's like men that are men of God have such a unique, distinct advantage against men that are not. It's like, 'Well, I wonder why?' Dude, because it's the most powerful being ever that is omnipotent and created all of us. Wouldn't you want Him on your team? It's so clear to me.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 08 80+ pick; queued behind Batch 07.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Why men of God have an unfair advantage.",
+      "postDesc": "Tyler Hall shares why anchoring your identity in faith gives men a steadiness and foundation the world can't shake.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#faith #menofgod #christianmen #masculinity #purpose #tylerhall #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-01",
+      "batch": "Batch 09",
+      "episodeId": "ugN20nMpOqc",
+      "episode": "I Was at a Wedding When I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=ugN20nMpOqc",
+      "startLink": "https://www.youtube.com/watch?v=ugN20nMpOqc&t=3523s",
+      "speaker": "Shayna Weston",
+      "start": "58:43.4",
+      "end": "59:09.5",
+      "startSec": 3523,
+      "endSec": 3550,
+      "duration": 26.1,
+      "ig": 90,
+      "yt": 74,
+      "pattern": "P8",
+      "patternFull": "P8 Faith / spiritual belief",
+      "flag988": false,
+      "hook": "I used to demand miracles from God. Losing my brother and dad taught me: sometimes a miracle is mercy.",
+      "quote": "It really changed me to know God more intimately. I ended up walking away with a different type of faith than I had before. I was a very bold Christian—I was very demanding of miracles and all the things—and it actually humbled me. It humbled me to know that it's God's will and it's not ours, and sometimes a miracle is mercy.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "I used to demand miracles from God. Sometimes a miracle is mercy.",
+      "postDesc": "After losing both her brother and her dad, Shayna Weston shares how grief reshaped the way she prays and sees God's mercy.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#faith #grief #mercy #miracles #christianencouragement #healing #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-02",
+      "batch": "Batch 09",
+      "episodeId": "zEXI3sZJY2E",
+      "episode": "His Last Words Were a Warning... I Just Didn’t Know It Yet",
+      "episodeUrl": "https://www.youtube.com/watch?v=zEXI3sZJY2E",
+      "startLink": "https://www.youtube.com/watch?v=zEXI3sZJY2E&t=2582s",
+      "speaker": "Ben Longshore",
+      "start": "43:02.9",
+      "end": "43:34.8",
+      "startSec": 2583,
+      "endSec": 2615,
+      "duration": 31.9,
+      "ig": 89,
+      "yt": 72,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": false,
+      "hook": "Stop worrying about saying the perfect thing to a grieving family. Just show up.",
+      "quote": "A lot of times as adults, we think, 'What am I going to say to that person? I have no idea what to say.' But the important part is just being there for them. The kids will remember your face, will remember that you came around. And advice I would give to people is: do not worry about saying the perfect thing. If you say something that irritates them or angers the person, you can always apologize later—but they'll be grateful that you were there and that you're trying to be there for them.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Stop worrying about saying the perfect thing to a grieving family. Just show up.",
+      "postDesc": "Ben Longshore shares the simplest truth about supporting someone in fresh grief: you don't need the right words—your presence is enough.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#griefsupport #justshowup #empathy #grief #community #loss #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-03",
+      "batch": "Batch 09",
+      "episodeId": "ugN20nMpOqc",
+      "episode": "I Was at a Wedding When I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=ugN20nMpOqc",
+      "startLink": "https://www.youtube.com/watch?v=ugN20nMpOqc&t=3367s",
+      "speaker": "Shayna Weston",
+      "start": "56:07.6",
+      "end": "56:37.5",
+      "startSec": 3368,
+      "endSec": 3398,
+      "duration": 29.9,
+      "ig": 89,
+      "yt": 82,
+      "pattern": "P8",
+      "patternFull": "P8 Faith / spiritual belief",
+      "flag988": false,
+      "hook": "My dying dad hadn't spoken in days. Then he mustered one last word.",
+      "quote": "He hadn't talked for a couple of days, and he had all this fluid built up in his throat. And I said, 'I just need you to promise me that you will go to Jesus and you will accept Him, and I'll know that you're with Him.' And he mustered up—and it seemed so hard for him to say it—but he said, 'Okay.' And those were his last words.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "My dying dad hadn't spoken in days. Then he mustered one last word.",
+      "postDesc": "Shayna Weston recounts the unforgettable final moment with her dad when, after days of silence, he found the strength for one last word.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#grief #fatherhood #faith #lastwords #family #love #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-04",
+      "batch": "Batch 09",
+      "episodeId": "WGRzboJKExY",
+      "episode": "ER Psychotherapist: The Worst Day of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=WGRzboJKExY",
+      "startLink": "https://www.youtube.com/watch?v=WGRzboJKExY&t=2365s",
+      "speaker": "Dr. Marlon Rollins",
+      "start": "39:25.0",
+      "end": "39:59.7",
+      "startSec": 2365,
+      "endSec": 2400,
+      "duration": 34.7,
+      "ig": 88,
+      "yt": 76,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": true,
+      "hook": "One year after losing her mom to suicide, a 14-year-old wrote this tribute.",
+      "quote": "The way hundreds of freckles were scattered upon her cheeks, and the way she had come from so much pain and still managed to give out so much love. The way that she belted her heart out to the songs trying to hit notes she knew she never could accomplish, but she still did it because she wanted to. The way she gave all her life and loved her only child and struggled to give her the world. That beautiful woman was my mother. The woman I have and will love more than anything. She was my reflection—the way she smiled, laughed, loved, and cried.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "One year after losing her mom to suicide, a 14-year-old wrote this tribute.",
+      "postDesc": "Dr. Marlon Rollins reads the moving tribute his 14-year-old niece wrote one year after losing her mother—a reminder of love, honesty, and why reaching out matters.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#suicideprevention #grief #mentalhealth #988lifeline #healing #tribute #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-05",
+      "batch": "Batch 09",
+      "episodeId": "ugN20nMpOqc",
+      "episode": "I Was at a Wedding When I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=ugN20nMpOqc",
+      "startLink": "https://www.youtube.com/watch?v=ugN20nMpOqc&t=3571s",
+      "speaker": "Shayna Weston",
+      "start": "59:31.7",
+      "end": "60:08.2",
+      "startSec": 3572,
+      "endSec": 3608,
+      "duration": 36.5,
+      "ig": 87,
+      "yt": 70,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": false,
+      "hook": "After profound loss, you stop chasing money and status—and only care about loving people.",
+      "quote": "I feel like when you go through such profound loss, that you end up looking at life differently. You don't chase money, you don't chase material things, you don't chase admiration, you don't chase any of that—because you end up just wanting to spend life loving other people, doing the things that actually matter. We don't have a lot of time here, and we don't know if we're going to live tomorrow. And so wanting to live a life pouring into other people is something that I walked away with.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "After profound loss, you stop chasing money and status—and only care about loving people.",
+      "postDesc": "Shayna Weston explains how walking through deep grief strips away everything superficial and clarifies what actually matters in life.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#grief #perspective #lovepeople #purpose #healing #lifeafterloss #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-06",
+      "batch": "Batch 09",
+      "episodeId": "Sa7rx61nez8",
+      "episode": "What My Kids Saw the Next Morning Still Haunts Me",
+      "episodeUrl": "https://www.youtube.com/watch?v=Sa7rx61nez8",
+      "startLink": "https://www.youtube.com/watch?v=Sa7rx61nez8&t=2853s",
+      "speaker": "John",
+      "start": "47:33.5",
+      "end": "48:06.4",
+      "startSec": 2854,
+      "endSec": 2886,
+      "duration": 32.9,
+      "ig": 87,
+      "yt": 72,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "Growing up without a dad, I asked God: 'Show me what a real man is.'",
+      "quote": "And I remember asking God, 'What is a man?' You know, and I asked God to show me what a man is, because I didn't have a father figure or anybody to show me. So He started giving me—not what the world says a man is, not anything worldly—what God says a man is: like Christ, you know.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "Growing up without a dad, I asked God: 'Show me what a real man is.'",
+      "postDesc": "John opens up about growing up fatherless, praying for guidance on what true manhood looks like, and breaking generational cycles for his own family.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#fatherhood #faith #manhood #dadlife #breakingcycles #family #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-07",
+      "batch": "Batch 09",
+      "episodeId": "ugN20nMpOqc",
+      "episode": "I Was at a Wedding When I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=ugN20nMpOqc",
+      "startLink": "https://www.youtube.com/watch?v=ugN20nMpOqc&t=3640s",
+      "speaker": "Shayna Weston",
+      "start": "60:40.3",
+      "end": "61:16.7",
+      "startSec": 3640,
+      "endSec": 3677,
+      "duration": 36.4,
+      "ig": 86,
+      "yt": 68,
+      "pattern": "P8",
+      "patternFull": "P8 Faith / spiritual belief",
+      "flag988": false,
+      "hook": "If you can look up, you can get up.",
+      "quote": "Because going through what I've gone through, it was God that I clung onto. It was God that picked me up every single time I would get knocked down. He gave me this faith of: if you can look up, you can get up. And He just walked with me one day at a time. I remember hearing this quote from somebody that I met along the way: if you put your eyes on the Son—Jesus—then all the shadows will fall behind.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "If you can look up, you can get up.",
+      "postDesc": "When grief feels like it has knocked you flat, Shayna Weston shares the anchor phrase that helped her keep standing back up.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#hope #faith #resilience #grief #encouragement #keepgoing #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-08",
+      "batch": "Batch 09",
+      "episodeId": "WGRzboJKExY",
+      "episode": "ER Psychotherapist: The Worst Day of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=WGRzboJKExY",
+      "startLink": "https://www.youtube.com/watch?v=WGRzboJKExY&t=2197s",
+      "speaker": "Tyler Hall",
+      "start": "36:37.5",
+      "end": "36:54.1",
+      "startSec": 2198,
+      "endSec": 2214,
+      "duration": 16.6,
+      "ig": 85,
+      "yt": 72,
+      "pattern": "P6",
+      "patternFull": "P6 Belief about supporting or caring for others",
+      "flag988": true,
+      "hook": "The dangerous suicide myth that keeps people silent.",
+      "quote": "And one of the things that they talk about is this misconception that if you ask somebody if they're having suicidal thoughts, that it's going to plant the thought in their mind and next thing you know, they're going to take their life—and it's just not true.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "The dangerous suicide myth that keeps people silent.",
+      "postDesc": "Host Tyler Hall challenges a common misconception about talking openly about suicide—and why honest conversation saves lives.\n\nIf you or someone you know is struggling or in crisis, call or text 988 or chat at 988lifeline.org — free, confidential, 24/7.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#suicideprevention #mentalhealth #988lifeline #breakthesilence #tylerhall #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-09",
+      "batch": "Batch 09",
+      "episodeId": "WGRzboJKExY",
+      "episode": "ER Psychotherapist: The Worst Day of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=WGRzboJKExY",
+      "startLink": "https://www.youtube.com/watch?v=WGRzboJKExY&t=3790s",
+      "speaker": "Dr. Marlon Rollins",
+      "start": "63:10.0",
+      "end": "63:42.2",
+      "startSec": 3790,
+      "endSec": 3822,
+      "duration": 32.2,
+      "ig": 84,
+      "yt": 70,
+      "pattern": "P7",
+      "patternFull": "P7 Fatherhood and parenting beliefs",
+      "flag988": false,
+      "hook": "ER psychotherapist: the exact age kids should get a smartphone (and why).",
+      "quote": "I would probably say until somebody's like 15, 16 years old, honestly, before you start getting devices in front of them. The sad thing is I'll see the infant has the tablet in front of it—and guess what happens when you take it away? The kids start screaming. It's insane. And so the best outcomes I've seen with kids is kids who don't have access to that kind of stuff. Getting them reading, studying languages, social activity—those kids typically have more resilience because what we're introducing for them is what we call delayed gratification.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "ER psychotherapist: the exact age kids should get a smartphone (and why).",
+      "postDesc": "Drawing from years in the ER treating youth mental health crises, Dr. Marlon Rollins gives parents a clear, practical benchmark for delaying smartphones.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#parenting #kidsmentalhealth #smartphones #waituntil8th #fatherhood #mentalhealth #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
+        "notes": ""
+      },
+      "versionHistory": []
+    },
+    {
+      "id": "B09-10",
+      "batch": "Batch 09",
+      "episodeId": "ugN20nMpOqc",
+      "episode": "I Was at a Wedding When I Got the Worst Call of My Life...",
+      "episodeUrl": "https://www.youtube.com/watch?v=ugN20nMpOqc",
+      "startLink": "https://www.youtube.com/watch?v=ugN20nMpOqc&t=3465s",
+      "speaker": "Tyler Hall",
+      "start": "57:45.3",
+      "end": "58:10.0",
+      "startSec": 3465,
+      "endSec": 3490,
+      "duration": 24.7,
+      "ig": 82,
+      "yt": 64,
+      "pattern": "P5",
+      "patternFull": "P5 Contrarian belief about grief",
+      "flag988": false,
+      "hook": "What 'compound trauma' actually feels like.",
+      "quote": "Like you go through one thing, and it almost feels like somebody pushes you down to the ground. And you're on the ground, and just as you're starting to get up, before you can get on your feet, they just shove you again—right back to the ground. And it's like you're grasping for whatever you can to stand up, and you just keep getting pushed down. That's the way that I visualize what you said here.",
+      "status": "Queued (80+)",
+      "qaScore": null,
+      "qaNote": "Batch 09 80+ pick; queued behind Batch 08.",
+      "edits": [],
+      "driveFiles": [],
+      "postTitle": "What 'compound trauma' actually feels like.",
+      "postDesc": "Tyler Hall breaks down why back-to-back losses hit differently—and why healing takes patience when grief stacks on top of grief.\n\nFull episode of The Rollercoaster Podcast with Tyler Hall on YouTube.",
+      "postHashtags": "#trauma #grief #mentalhealth #healing #compoundtrauma #tylerhall #rollercoasterpodcast",
+      "thumbnail": null,
+      "videos": [],
+      "captions": [],
+      "priority": false,
+      "prioritizedAt": null,
+      "actualPerformance": {
+        "posted": false,
+        "postedDate": null,
+        "platform": null,
+        "views": null,
+        "retentionPct": null,
+        "shares": null,
+        "likes": null,
+        "saves": null,
         "notes": ""
       },
       "versionHistory": []
@@ -2957,7 +4481,7 @@
           "start": "45:13.5",
           "end": "45:38.2",
           "ig": 88,
-          "status": "Queued (80+)"
+          "status": "Approved (In Drive)"
         },
         {
           "id": "B02-03",
@@ -3025,7 +4549,7 @@
           "start": "47:05.9",
           "end": "47:37.5",
           "ig": 80,
-          "status": "Approved (On Box)"
+          "status": "Approved (In Drive)"
         },
         {
           "id": "B01-05",
@@ -3034,7 +4558,7 @@
           "start": "42:14.3",
           "end": "42:37.3",
           "ig": 87,
-          "status": "Approved (On Box)"
+          "status": "Approved (In Drive)"
         },
         {
           "id": "B01-08",
@@ -3157,7 +4681,7 @@
           "start": "75:33.9",
           "end": "76:02.1",
           "ig": 86,
-          "status": "Queued (80+)"
+          "status": "Approved (In Drive)"
         },
         {
           "id": "B02-06",
@@ -3248,7 +4772,7 @@
           "start": "48:51.3",
           "end": "49:19.5",
           "ig": 82,
-          "status": "Approved (On Box)"
+          "status": "Approved (In Drive)"
         },
         {
           "id": "B01-10",
@@ -3808,6 +5332,430 @@
           "status": "Queued (80+)"
         }
       ]
+    },
+    {
+      "id": "F_2KFjet09k",
+      "title": "My Husband Didn't Die of a Heart Attack, He Died from Something Much Worse...",
+      "url": "https://www.youtube.com/watch?v=F_2KFjet09k",
+      "guest": "Adriana Sansam",
+      "durationSec": 2878,
+      "views": 108680,
+      "date": "2026-01-20",
+      "batches": [
+        "Batch 07"
+      ],
+      "windows": [
+        {
+          "id": "B07-01",
+          "startSec": 2652,
+          "endSec": 2682,
+          "start": "44:11.7",
+          "end": "44:41.5",
+          "ig": 91,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B07-02",
+          "startSec": 2751,
+          "endSec": 2787,
+          "start": "45:51.1",
+          "end": "46:26.6",
+          "ig": 90,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B07-05",
+          "startSec": 1194,
+          "endSec": 1229,
+          "start": "19:53.5",
+          "end": "20:29.0",
+          "ig": 87,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B07-10",
+          "startSec": 2321,
+          "endSec": 2346,
+          "start": "38:41.3",
+          "end": "39:06.1",
+          "ig": 82,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "e02WF2EAPEc",
+      "title": "He Thought it Was Allergies - Now My Husband is Dead",
+      "url": "https://www.youtube.com/watch?v=e02WF2EAPEc",
+      "guest": "Ashley Leatham",
+      "durationSec": 3596,
+      "views": 83864,
+      "date": "2026-10-13",
+      "batches": [
+        "Batch 07"
+      ],
+      "windows": [
+        {
+          "id": "B07-03",
+          "startSec": 2984,
+          "endSec": 3013,
+          "start": "49:44.4",
+          "end": "50:12.8",
+          "ig": 89,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B07-06",
+          "startSec": 3287,
+          "endSec": 3315,
+          "start": "54:46.9",
+          "end": "55:14.6",
+          "ig": 87,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B07-07",
+          "startSec": 3403,
+          "endSec": 3433,
+          "start": "56:42.5",
+          "end": "57:12.9",
+          "ig": 85,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "S-D6vhXsWiA",
+      "title": "I Thought It Was Love. It Was 18 Years of Abuse. | Lyndsey Hackford",
+      "url": "https://www.youtube.com/watch?v=S-D6vhXsWiA",
+      "guest": "Lyndsey Hackford",
+      "durationSec": 2133,
+      "views": 223728,
+      "date": "2025-12-23",
+      "batches": [
+        "Batch 07"
+      ],
+      "windows": [
+        {
+          "id": "B07-04",
+          "startSec": 2092,
+          "endSec": 2127,
+          "start": "34:52.4",
+          "end": "35:27.0",
+          "ig": 88,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B07-08",
+          "startSec": 2044,
+          "endSec": 2077,
+          "start": "34:04.4",
+          "end": "34:37.3",
+          "ig": 85,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "17LjHmXvJ1E",
+      "title": "I Was Getting Ready When My Worst Nightmare Came True...",
+      "url": "https://www.youtube.com/watch?v=17LjHmXvJ1E",
+      "guest": "Mya Ludwig",
+      "durationSec": 2557,
+      "views": 85737,
+      "date": "2026-09-01",
+      "batches": [
+        "Batch 07"
+      ],
+      "windows": [
+        {
+          "id": "B07-09",
+          "startSec": 1597,
+          "endSec": 1617,
+          "start": "26:37.4",
+          "end": "26:57.1",
+          "ig": 83,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "2neqS429jW8",
+      "title": "We Were About to Get Married, Now My Fiancée Is Dead",
+      "url": "https://www.youtube.com/watch?v=2neqS429jW8",
+      "guest": "Baylee Barnes",
+      "durationSec": 2272,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 08"
+      ],
+      "windows": [
+        {
+          "id": "B08-01",
+          "startSec": 2009,
+          "endSec": 2036,
+          "start": "33:28.8",
+          "end": "33:56.3",
+          "ig": 91,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-02",
+          "startSec": 2133,
+          "endSec": 2168,
+          "start": "35:32.5",
+          "end": "36:08.3",
+          "ig": 89,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-04",
+          "startSec": 1823,
+          "endSec": 1857,
+          "start": "30:22.7",
+          "end": "30:57.4",
+          "ig": 88,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-09",
+          "startSec": 1891,
+          "endSec": 1927,
+          "start": "31:31.3",
+          "end": "32:06.9",
+          "ig": 84,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "NXehEpppt5A",
+      "title": "My Parents Horrifying Screams Still Haunt Me to This Day",
+      "url": "https://www.youtube.com/watch?v=NXehEpppt5A",
+      "guest": "Jake & Joe Sharp",
+      "durationSec": 2708,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 08"
+      ],
+      "windows": [
+        {
+          "id": "B08-03",
+          "startSec": 2388,
+          "endSec": 2419,
+          "start": "39:48.0",
+          "end": "40:18.5",
+          "ig": 88,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-05",
+          "startSec": 2669,
+          "endSec": 2698,
+          "start": "44:29.2",
+          "end": "44:58.2",
+          "ig": 87,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-07",
+          "startSec": 2543,
+          "endSec": 2571,
+          "start": "42:23.1",
+          "end": "42:51.0",
+          "ig": 86,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "kzsdsjSHawM",
+      "title": "We Had the Perfect Life, Then I Got the Worst Call of My Life...",
+      "url": "https://www.youtube.com/watch?v=kzsdsjSHawM",
+      "guest": "Tyler Hall (w/ Aleksei Archer)",
+      "durationSec": 3416,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 08"
+      ],
+      "windows": [
+        {
+          "id": "B08-06",
+          "startSec": 1772,
+          "endSec": 1799,
+          "start": "29:31.8",
+          "end": "29:59.3",
+          "ig": 86,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-08",
+          "startSec": 2824,
+          "endSec": 2849,
+          "start": "47:04.1",
+          "end": "47:28.5",
+          "ig": 85,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B08-10",
+          "startSec": 1732,
+          "endSec": 1754,
+          "start": "28:52.1",
+          "end": "29:13.5",
+          "ig": 83,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "ugN20nMpOqc",
+      "title": "I Was at a Wedding When I Got the Worst Call of My Life...",
+      "url": "https://www.youtube.com/watch?v=ugN20nMpOqc",
+      "guest": "Shayna Weston",
+      "durationSec": 3737,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 09"
+      ],
+      "windows": [
+        {
+          "id": "B09-01",
+          "startSec": 3523,
+          "endSec": 3550,
+          "start": "58:43.4",
+          "end": "59:09.5",
+          "ig": 90,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B09-03",
+          "startSec": 3368,
+          "endSec": 3398,
+          "start": "56:07.6",
+          "end": "56:37.5",
+          "ig": 89,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B09-05",
+          "startSec": 3572,
+          "endSec": 3608,
+          "start": "59:31.7",
+          "end": "60:08.2",
+          "ig": 87,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B09-07",
+          "startSec": 3640,
+          "endSec": 3677,
+          "start": "60:40.3",
+          "end": "61:16.7",
+          "ig": 86,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B09-10",
+          "startSec": 3465,
+          "endSec": 3490,
+          "start": "57:45.3",
+          "end": "58:10.0",
+          "ig": 82,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "zEXI3sZJY2E",
+      "title": "His Last Words Were a Warning... I Just Didn’t Know It Yet",
+      "url": "https://www.youtube.com/watch?v=zEXI3sZJY2E",
+      "guest": "Ben Longshore",
+      "durationSec": 5569,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 09"
+      ],
+      "windows": [
+        {
+          "id": "B09-02",
+          "startSec": 2583,
+          "endSec": 2615,
+          "start": "43:02.9",
+          "end": "43:34.8",
+          "ig": 89,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "WGRzboJKExY",
+      "title": "ER Psychotherapist: The Worst Day of My Life...",
+      "url": "https://www.youtube.com/watch?v=WGRzboJKExY",
+      "guest": "Dr. Marlon Rollins",
+      "durationSec": 5247,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 09"
+      ],
+      "windows": [
+        {
+          "id": "B09-04",
+          "startSec": 2365,
+          "endSec": 2400,
+          "start": "39:25.0",
+          "end": "39:59.7",
+          "ig": 88,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B09-08",
+          "startSec": 2198,
+          "endSec": 2214,
+          "start": "36:37.5",
+          "end": "36:54.1",
+          "ig": 85,
+          "status": "Queued (80+)"
+        },
+        {
+          "id": "B09-09",
+          "startSec": 3790,
+          "endSec": 3822,
+          "start": "63:10.0",
+          "end": "63:42.2",
+          "ig": 84,
+          "status": "Queued (80+)"
+        }
+      ]
+    },
+    {
+      "id": "Sa7rx61nez8",
+      "title": "What My Kids Saw the Next Morning Still Haunts Me",
+      "url": "https://www.youtube.com/watch?v=Sa7rx61nez8",
+      "guest": "Erica Muniz & John",
+      "durationSec": 3477,
+      "views": 0,
+      "date": "",
+      "batches": [
+        "Batch 09"
+      ],
+      "windows": [
+        {
+          "id": "B09-06",
+          "startSec": 2854,
+          "endSec": 2886,
+          "start": "47:33.5",
+          "end": "48:06.4",
+          "ig": 87,
+          "status": "Queued (80+)"
+        }
+      ]
     }
   ],
   "unscannedEpisodes": [
@@ -3933,17 +5881,6 @@
       "isLongForm": false
     },
     {
-      "id": "e02WF2EAPEc",
-      "title": "He Thought it Was Allergies - Now My Husband is Dead",
-      "url": "https://www.youtube.com/watch?v=e02WF2EAPEc",
-      "durationSec": 3596,
-      "durationMin": 60,
-      "views": 83864,
-      "date": "2026-10-13",
-      "recentRank": 12,
-      "isLongForm": true
-    },
-    {
       "id": "Txgjp0JFY80",
       "title": "\"Oh God!\" - Her Last Word's Before Sudden Death",
       "url": "https://www.youtube.com/watch?v=Txgjp0JFY80",
@@ -4063,17 +6000,6 @@
       "date": null,
       "recentRank": 36,
       "isLongForm": false
-    },
-    {
-      "id": "17LjHmXvJ1E",
-      "title": "I Was Getting Ready When My Worst Nightmare Came True...",
-      "url": "https://www.youtube.com/watch?v=17LjHmXvJ1E",
-      "durationSec": 2557,
-      "durationMin": 43,
-      "views": 85737,
-      "date": "2026-09-01",
-      "recentRank": 26,
-      "isLongForm": true
     },
     {
       "id": "dvro0I1j6u0",
@@ -4351,17 +6277,6 @@
       "isLongForm": false
     },
     {
-      "id": "2neqS429jW8",
-      "title": "We Were About to Get Married, Now My Fiancée Is Dead",
-      "url": "https://www.youtube.com/watch?v=2neqS429jW8",
-      "durationSec": 2272,
-      "durationMin": 38,
-      "views": null,
-      "date": null,
-      "recentRank": 67,
-      "isLongForm": true
-    },
-    {
       "id": "WQJv4vNSzwY",
       "title": "Her Mom Died in Her Arms & Her Siblings Were Next...",
       "url": "https://www.youtube.com/watch?v=WQJv4vNSzwY",
@@ -4406,17 +6321,6 @@
       "isLongForm": false
     },
     {
-      "id": "WGRzboJKExY",
-      "title": "ER Psychotherapist: The Worst Day of My Life...",
-      "url": "https://www.youtube.com/watch?v=WGRzboJKExY",
-      "durationSec": 5247,
-      "durationMin": 87,
-      "views": null,
-      "date": null,
-      "recentRank": 73,
-      "isLongForm": true
-    },
-    {
       "id": "UNBo4ntYEsc",
       "title": "Her Husband Died 10 Weeks Ago, Here's Her Story",
       "url": "https://www.youtube.com/watch?v=UNBo4ntYEsc",
@@ -4425,17 +6329,6 @@
       "views": null,
       "date": null,
       "recentRank": 74,
-      "isLongForm": true
-    },
-    {
-      "id": "NXehEpppt5A",
-      "title": "My Parents Horrifying Screams Still Haunt Me to This Day",
-      "url": "https://www.youtube.com/watch?v=NXehEpppt5A",
-      "durationSec": 2708,
-      "durationMin": 45,
-      "views": null,
-      "date": null,
-      "recentRank": 75,
       "isLongForm": true
     },
     {
@@ -4461,17 +6354,6 @@
       "isLongForm": false
     },
     {
-      "id": "Sa7rx61nez8",
-      "title": "What My Kids Saw the Next Morning Still Haunts Me",
-      "url": "https://www.youtube.com/watch?v=Sa7rx61nez8",
-      "durationSec": 3477,
-      "durationMin": 58,
-      "views": null,
-      "date": null,
-      "recentRank": 78,
-      "isLongForm": true
-    },
-    {
       "id": "XN88ypsU5Ag",
       "title": "Her Daughter Sprayed Febreeze on Herself, Now She's Dead",
       "url": "https://www.youtube.com/watch?v=XN88ypsU5Ag",
@@ -4491,17 +6373,6 @@
       "views": null,
       "date": null,
       "recentRank": 80,
-      "isLongForm": true
-    },
-    {
-      "id": "kzsdsjSHawM",
-      "title": "We Had the Perfect Life, Then I Got the Worst Call of My Life...",
-      "url": "https://www.youtube.com/watch?v=kzsdsjSHawM",
-      "durationSec": 3416,
-      "durationMin": 57,
-      "views": null,
-      "date": null,
-      "recentRank": 81,
       "isLongForm": true
     },
     {
@@ -4747,17 +6618,6 @@
       "isLongForm": true
     },
     {
-      "id": "F_2KFjet09k",
-      "title": "My Husband Didn't Die of a Heart Attack, He Died from Something Much Worse...",
-      "url": "https://www.youtube.com/watch?v=F_2KFjet09k",
-      "durationSec": 2878,
-      "durationMin": 48,
-      "views": 108680,
-      "date": "2026-01-20",
-      "recentRank": 93,
-      "isLongForm": true
-    },
-    {
       "id": "PbZEMvUtKvc",
       "title": "I Left Her to Put the Kids in Bed - Now My Wife Dead...",
       "url": "https://www.youtube.com/watch?v=PbZEMvUtKvc",
@@ -4802,17 +6662,6 @@
       "isLongForm": true
     },
     {
-      "id": "ugN20nMpOqc",
-      "title": "I Was at a Wedding When I Got the Worst Call of My Life...",
-      "url": "https://www.youtube.com/watch?v=ugN20nMpOqc",
-      "durationSec": 3737,
-      "durationMin": 62,
-      "views": null,
-      "date": null,
-      "recentRank": 112,
-      "isLongForm": true
-    },
-    {
       "id": "ziEMLdlRvrE",
       "title": "Family Funeral Turned into My Mother's Worst Nightmare...",
       "url": "https://www.youtube.com/watch?v=ziEMLdlRvrE",
@@ -4854,17 +6703,6 @@
       "views": 177678,
       "date": "2025-12-26",
       "recentRank": 102,
-      "isLongForm": true
-    },
-    {
-      "id": "S-D6vhXsWiA",
-      "title": "I Thought It Was Love. It Was 18 Years of Abuse. | Lyndsey Hackford",
-      "url": "https://www.youtube.com/watch?v=S-D6vhXsWiA",
-      "durationSec": 2133,
-      "durationMin": 36,
-      "views": 223728,
-      "date": "2025-12-23",
-      "recentRank": 103,
       "isLongForm": true
     },
     {
@@ -4920,17 +6758,6 @@
       "views": 371529,
       "date": "2025-12-11",
       "recentRank": 108,
-      "isLongForm": true
-    },
-    {
-      "id": "zEXI3sZJY2E",
-      "title": "His Last Words Were a Warning... I Just Didn’t Know It Yet",
-      "url": "https://www.youtube.com/watch?v=zEXI3sZJY2E",
-      "durationSec": 5569,
-      "durationMin": 93,
-      "views": null,
-      "date": null,
-      "recentRank": 123,
       "isLongForm": true
     },
     {

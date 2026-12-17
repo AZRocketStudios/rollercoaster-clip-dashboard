@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapA,Poppins,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: HookA,Poppins,80,&H00FFFFFF,&H00FFFFFF,&H50101010,&H00000000,-1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: CapB,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,0,0,0,0,100,100,1,0,3,16,0,5,60,60,0,1
+Style: TitleB,Barlow Condensed Black,104,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TitleB,,0,0,0,,{\pos(540,960)}DON'T SAY 'LET ME KNOW\NIF YOU NEED ANYTHING.'
+Dialogue: 1,0:00:00.50,0:00:02.05,CapB,,0,0,0,,{\pos(540, 770)}SO NOT DISAPPEARING
+Dialogue: 1,0:00:02.05,0:00:02.20,CapB,,0,0,0,,{\pos(540, 770)}AND {\c&H0000B3FF&}BEING PRESENT{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.20,0:00:03.62,CapB,,0,0,0,,{\pos(540, 1170)}AND {\c&H0000B3FF&}BEING PRESENT{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.62,0:00:06.22,CapB,,0,0,0,,{\pos(540, 1170)}IS THE BIGGEST THING.
+Dialogue: 1,0:00:06.88,0:00:07.60,CapB,,0,0,0,,{\pos(540, 1170)}DON'T TRY TO
+Dialogue: 1,0:00:07.60,0:00:08.42,CapB,,0,0,0,,{\pos(540, 1170)}FIX THEM.
+Dialogue: 1,0:00:09.10,0:00:09.88,CapB,,0,0,0,,{\pos(540, 1170)}DON'T TRY TO
+Dialogue: 1,0:00:09.88,0:00:10.48,CapB,,0,0,0,,{\pos(540, 1170)}DISTRACT THEM
+Dialogue: 1,0:00:10.48,0:00:11.30,CapB,,0,0,0,,{\pos(540, 1170)}BY OFFERING SOMETHING
+Dialogue: 1,0:00:11.80,0:00:12.70,CapB,,0,0,0,,{\pos(540, 1170)}THAT YOU THINK IS
+Dialogue: 1,0:00:12.70,0:00:13.34,CapB,,0,0,0,,{\pos(540, 1170)}GOING TO MAKE
+Dialogue: 1,0:00:13.34,0:00:13.84,CapB,,0,0,0,,{\pos(540, 1170)}THEIR SITUATION
+Dialogue: 1,0:00:13.84,0:00:14.44,CapB,,0,0,0,,{\pos(540, 1170)}ANY BETTER,
+Dialogue: 1,0:00:14.44,0:00:15.64,CapB,,0,0,0,,{\pos(540, 1170)}BECAUSE IT'S NOT.
+Dialogue: 1,0:00:15.64,0:00:17.50,CapB,,0,0,0,,{\pos(540, 1170)}YEAH. {\c&H0000B3FF&}SHOW UP{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.60,0:00:19.05,CapB,,0,0,0,,{\pos(540, 1170)}WHEN THEY NEED YOU.
+Dialogue: 1,0:00:19.30,0:00:20.60,CapB,,0,0,0,,{\pos(540, 1170)}DON'T SAY,
+Dialogue: 1,0:00:21.15,0:00:21.65,CapB,,0,0,0,,{\pos(540, 1170)}'LET ME KNOW
+Dialogue: 1,0:00:21.65,0:00:22.85,CapB,,0,0,0,,{\pos(540, 1170)}IF YOU NEED ANYTHING,'
+Dialogue: 1,0:00:22.85,0:00:23.25,CapB,,0,0,0,,{\pos(540, 1170)}BECAUSE I CAN
+Dialogue: 1,0:00:23.25,0:00:23.95,CapB,,0,0,0,,{\pos(540, 1170)}PROMISE YOU
+Dialogue: 1,0:00:23.95,0:00:24.82,CapB,,0,0,0,,{\pos(540, 1170)}{\c&H0000B3FF&}THEY'RE NOT.{\c&H00FFFFFF&}
