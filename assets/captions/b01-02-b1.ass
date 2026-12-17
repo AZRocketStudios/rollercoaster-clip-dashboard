@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapA,Poppins,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: HookA,Poppins,80,&H00FFFFFF,&H00FFFFFF,&H50101010,&H00000000,-1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: CapB,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,0,0,0,0,100,100,1,0,3,16,0,5,60,60,0,1
+Style: TitleB,Barlow Condensed Black,104,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TitleB,,0,0,0,,{\pos(540,960)}HE DIDN'T CHANGE ME BY DYING.\NHE CHANGED ME BY LIVING.
+Dialogue: 1,0:00:00.50,0:00:01.02,CapB,,0,0,0,,{\pos(540, 770)}I LOVE HIM
+Dialogue: 1,0:00:01.02,0:00:01.76,CapB,,0,0,0,,{\pos(540, 770)}SO MUCH
+Dialogue: 1,0:00:01.76,0:00:02.20,CapB,,0,0,0,,{\pos(540, 770)}AND I'VE
+Dialogue: 1,0:00:02.20,0:00:03.20,CapB,,0,0,0,,{\pos(540, 1170)}AND I'VE
+Dialogue: 1,0:00:03.20,0:00:03.51,CapB,,0,0,0,,{\pos(540, 1170)}SAID THIS BEFORE,
+Dialogue: 1,0:00:03.51,0:00:03.90,CapB,,0,0,0,,{\pos(540, 1400)}SAID THIS BEFORE,
+Dialogue: 1,0:00:03.90,0:00:04.82,CapB,,0,0,0,,{\pos(540, 1400)}BUT I WOULD TELL
+Dialogue: 1,0:00:04.82,0:00:05.70,CapB,,0,0,0,,{\pos(540, 1400)}HIM THAT
+Dialogue: 1,0:00:05.70,0:00:06.12,CapB,,0,0,0,,{\pos(540, 1400)}LIKE, HE
+Dialogue: 1,0:00:06.12,0:00:08.48,CapB,,0,0,0,,{\pos(540, 1400)}CHANGED MY LIFE.
+Dialogue: 1,0:00:08.48,0:00:08.70,CapB,,0,0,0,,{\pos(540, 1170)}CHANGED MY LIFE.
+Dialogue: 1,0:00:08.70,0:00:09.16,CapB,,0,0,0,,{\pos(540, 1170)}BUT IT'S NOT
+Dialogue: 1,0:00:09.16,0:00:10.36,CapB,,0,0,0,,{\pos(540, 1170)}BECAUSE OF HOW HE {\c&H0000B3FF&}DIED.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.36,0:00:12.18,CapB,,0,0,0,,{\pos(540, 1170)}LIKE, I'M NOT CHANGED.
+Dialogue: 1,0:00:12.18,0:00:13.64,CapB,,0,0,0,,{\pos(540, 1170)}HE DIDN'T CHANGE ME
+Dialogue: 1,0:00:13.64,0:00:14.46,CapB,,0,0,0,,{\pos(540, 1170)}BECAUSE HE {\c&H0000B3FF&}DIED.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.46,0:00:15.58,CapB,,0,0,0,,{\pos(540, 1170)}HE— I'M CHANGED
+Dialogue: 1,0:00:15.58,0:00:17.26,CapB,,0,0,0,,{\pos(540, 1170)}BECAUSE OF HOW HE {\c&H0000B3FF&}LIVED.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.26,0:00:18.46,CapB,,0,0,0,,{\pos(540, 1170)}AND YEAH, I
+Dialogue: 1,0:00:18.46,0:00:19.06,CapB,,0,0,0,,{\pos(540, 1170)}JUST, I
+Dialogue: 1,0:00:19.06,0:00:21.42,CapB,,0,0,0,,{\pos(540, 1170)}LEARNED SO MUCH FROM,
+Dialogue: 1,0:00:21.42,0:00:21.92,CapB,,0,0,0,,{\pos(540, 1170)}YEAH, JUST GETTING
+Dialogue: 1,0:00:21.92,0:00:22.62,CapB,,0,0,0,,{\pos(540, 1170)}TO LOVE HIM
+Dialogue: 1,0:00:22.62,0:00:23.94,CapB,,0,0,0,,{\pos(540, 1170)}AND BEING WITH HIM.

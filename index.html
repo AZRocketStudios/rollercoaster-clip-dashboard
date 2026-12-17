@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rollercoaster Podcast — Clip Pipeline Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile top bar -->
+    <header class="mobile-topbar">
+      <button id="mobileMenuBtn" class="icon-btn" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <div class="mobile-brand">
+        <span class="brand-dot"></span>
+        <span>Rollercoaster Clip Pipeline</span>
+      </div>
+      <button id="mobileSettingsBtn" class="icon-btn" aria-label="Settings">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </header>
+
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-lockup">
+          <div class="brand-mark">RC</div>
+          <div>
+            <div class="brand-title">Rollercoaster</div>
+            <div class="brand-sub">Clip Pipeline · AZ Rocket</div>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Close navigation">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Main sections">
+        <button class="nav-item active" data-section="batches">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          </span>
+          <span class="nav-label">Batches</span>
+          <span class="nav-badge" id="navCountBatches">0</span>
+        </button>
+
+        <button class="nav-item" data-section="episodes">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          </span>
+          <span class="nav-label">Episodes</span>
+          <span class="nav-badge" id="navCountEpisodes">0</span>
+        </button>
+
+        <button class="nav-item" data-section="scores">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </span>
+          <span class="nav-label">Scores</span>
+          <span class="nav-badge" id="navCountScores">80+</span>
+        </button>
+
+        <button class="nav-item" data-section="coverage">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="11" cy="18" r="2" fill="currentColor"/></svg>
+          </span>
+          <span class="nav-label">Coverage</span>
+          <span class="nav-badge" id="navCountCoverage">0</span>
+        </button>
+
+        <button class="nav-item" data-section="assets">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <span class="nav-label">Assets</span>
+          <span class="nav-badge" id="navCountAssets">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="policy-card">
+          <div class="policy-title">Handoff Guardrail</div>
+          <p id="sidebarPolicyText">0 clips posted. Clips only enter Kade's Approved Trial Reels Drive folder with Heston's OK.</p>
+          <a id="sidebarDriveLink" href="https://drive.google.com/drive/folders/1bPeTgL6X0_dQWF20U7JRsL8PlodEwECO" target="_blank" rel="noopener" class="policy-link">Open Approved Drive Folder ↗</a>
+        </div>
+
+        <div class="sidebar-actions">
+          <button id="themeToggleBtn" class="btn btn-ghost btn-sm" title="Toggle light/dark theme">
+            <span id="themeToggleLabel">Light Mode</span>
+          </button>
+          <button id="openSettingsBtn" class="btn btn-ghost btn-sm">
+            <span class="sync-dot" id="sidebarSyncDot"></span>
+            Settings
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top Header & KPI Bar -->
+      <div class="page-header">
+        <div>
+          <h1 id="sectionTitle">Clip Batches &amp; Catalog</h1>
+          <p class="page-subtitle" id="pageSubtitle">Tyler Hall · The Rollercoaster Podcast · Updated Dec 17, 2026</p>
+        </div>
+        <div class="header-actions">
+          <span class="status-pill pill-neutral" id="connectionBadge">Checking sync…</span>
+          <button id="exportJsonBtn" class="btn btn-secondary btn-sm">Export clips.json</button>
+        </div>
+      </div>
+
+      <!-- KPI Summary Bar -->
+      <section class="kpi-grid" id="kpiGrid" aria-label="Pipeline KPIs"></section>
+
+      <!-- Section Views -->
+      <section id="view-batches" class="view-section active"></section>
+      <section id="view-episodes" class="view-section"></section>
+      <section id="view-scores" class="view-section"></section>
+      <section id="view-coverage" class="view-section"></section>
+      <section id="view-assets" class="view-section"></section>
+    </main>
+  </div>
+
+  <!-- Video Player Modal -->
+  <div id="videoModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-dialog modal-video">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow" id="videoModalEyebrow">RENDERED REEL</div>
+          <h2 id="videoModalTitle">Clip Preview</h2>
+        </div>
+        <button class="icon-btn modal-close" data-close-modal="videoModal" aria-label="Close player">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="video-modal-body">
+        <div class="video-stage">
+          <video id="modalVideoEl" controls playsinline preload="metadata"></video>
+        </div>
+        <div class="video-sidebar">
+          <div id="videoVersionTabs" class="version-tabs"></div>
+          <div id="videoMetaDetails" class="video-meta-details"></div>
+          <div class="video-modal-actions" id="videoModalActions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Unapprove / Reject Modal -->
+  <div id="unapproveModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="unapproveModalTitle">
+    <div class="modal-dialog modal-sm">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow text-danger">UNAPPROVE / REQUEST RE-EDIT</div>
+          <h2 id="unapproveModalTitle">Unapprove Clip</h2>
+        </div>
+        <button class="icon-btn modal-close" data-close-modal="unapproveModal" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form id="unapproveForm" class="modal-body">
+        <p class="modal-help">
+          This marks the clip <strong>Rejected</strong> in <code>data/clips.json</code> (never deleting it from the tracker), appends an entry to <code>versionHistory</code>, and pings <strong>Editing Manager</strong> immediately.
+        </p>
+        <input type="hidden" id="unapproveClipId" />
+        <input type="hidden" id="unapproveEpisode" />
+        <div class="form-field">
+          <label for="unapproveVersion">Edit Version</label>
+          <select id="unapproveVersion"></select>
+        </div>
+        <div class="form-field">
+          <label for="unapproveReason">Reason / Requested Fixes <span class="req">*</span></label>
+          <textarea id="unapproveReason" rows="4" required placeholder="e.g. Split-screen framing off at 0:08, caption line breaks too tight, tighten ending by 0.5s…"></textarea>
+        </div>
+        <div id="unapproveFeedback" class="form-feedback hidden"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost" data-close-modal="unapproveModal">Cancel</button>
+          <button type="submit" id="unapproveSubmitBtn" class="btn btn-danger">Confirm Unapprove</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Asset & Metadata Manager Modal -->
+  <div id="assetModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="assetModalTitle">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow">ASSET &amp; METADATA MANAGER</div>
+          <h2 id="assetModalTitle">Manage Clip</h2>
+        </div>
+        <button class="icon-btn modal-close" data-close-modal="assetModal" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-asset-tab="media">Media Assets (Video / Thumb / Captions)</button>
+        <button class="tab-btn" data-asset-tab="metadata">Metadata &amp; Social Post</button>
+        <button class="tab-btn" data-asset-tab="performance">Actual Performance</button>
+        <button class="tab-btn" data-asset-tab="history">Version History</button>
+      </div>
+      <div id="assetModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Settings Drawer -->
+  <div id="settingsDrawer" class="drawer-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="settingsDrawerTitle">
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow">DASHBOARD SETTINGS</div>
+          <h2 id="settingsDrawerTitle">Sync &amp; Environment</h2>
+        </div>
+        <button class="icon-btn modal-close" data-close-modal="settingsDrawer" aria-label="Close settings">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="settingsBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
