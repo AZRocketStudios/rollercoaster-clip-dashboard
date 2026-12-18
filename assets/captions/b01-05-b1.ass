@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapA,Poppins,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,5,60,60,0,1
+Style: HookA,Poppins,80,&H00FFFFFF,&H00FFFFFF,&H50101010,&H00000000,-1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: CapB,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,0,0,0,0,100,100,1,0,3,16,0,5,60,60,0,1
+Style: TitleB,Barlow Condensed Black,104,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TitleB,,0,0,0,,{\pos(540,960)}DON'T AVOID SAYING\NTHEIR NAME.
+Dialogue: 1,0:00:00.50,0:00:01.06,CapB,,0,0,0,,{\pos(540, 770)}I THINK A LOT OF PEOPLE
+Dialogue: 1,0:00:01.06,0:00:01.58,CapB,,0,0,0,,{\pos(540, 770)}LIKE DON'T
+Dialogue: 1,0:00:01.58,0:00:02.20,CapB,,0,0,0,,{\pos(540, 770)}WANT TO BRING HIM UP
+Dialogue: 1,0:00:02.20,0:00:02.26,CapB,,0,0,0,,{\pos(540, 1170)}WANT TO BRING HIM UP
+Dialogue: 1,0:00:02.26,0:00:02.94,CapB,,0,0,0,,{\pos(540, 1170)}BECAUSE IT'LL
+Dialogue: 1,0:00:02.94,0:00:03.78,CapB,,0,0,0,,{\pos(540, 1170)}MAKE ME {\c&H0000B3FF&}SAD,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.78,0:00:04.72,CapB,,0,0,0,,{\pos(540, 1170)}BUT I'M
+Dialogue: 1,0:00:04.72,0:00:05.20,CapB,,0,0,0,,{\pos(540, 1170)}LIKE,
+Dialogue: 1,0:00:05.20,0:00:05.64,CapB,,0,0,0,,{\pos(540, 1170)}HE'S
+Dialogue: 1,0:00:05.64,0:00:06.02,CapB,,0,0,0,,{\pos(540, 1170)}LITERALLY
+Dialogue: 1,0:00:06.02,0:00:06.50,CapB,,0,0,0,,{\pos(540, 1170)}ALWAYS
+Dialogue: 1,0:00:06.50,0:00:07.42,CapB,,0,0,0,,{\pos(540, 1170)}ON MY MIND.
+Dialogue: 1,0:00:07.42,0:00:08.16,CapB,,0,0,0,,{\pos(540, 1170)}YEAH.
+Dialogue: 1,0:00:08.16,0:00:09.06,CapB,,0,0,0,,{\pos(540, 1170)}AND IT'S
+Dialogue: 1,0:00:09.06,0:00:09.58,CapB,,0,0,0,,{\pos(540, 1170)}OKAY IF IT
+Dialogue: 1,0:00:09.58,0:00:10.50,CapB,,0,0,0,,{\pos(540, 1170)}MAKES ME SAD,
+Dialogue: 1,0:00:10.50,0:00:11.84,CapB,,0,0,0,,{\pos(540, 1170)}LIKE
+Dialogue: 1,0:00:11.84,0:00:12.32,CapB,,0,0,0,,{\pos(540, 1170)}HE MEANT SOMETHING
+Dialogue: 1,0:00:12.32,0:00:12.70,CapB,,0,0,0,,{\pos(540, 1170)}TO ME
+Dialogue: 1,0:00:12.70,0:00:13.08,CapB,,0,0,0,,{\pos(540, 1170)}AND SO IF IT
+Dialogue: 1,0:00:13.08,0:00:13.80,CapB,,0,0,0,,{\pos(540, 1170)}MAKES ME SAD,
+Dialogue: 1,0:00:13.80,0:00:14.66,CapB,,0,0,0,,{\pos(540, 1170)}LIKE THAT'S
+Dialogue: 1,0:00:14.66,0:00:15.40,CapB,,0,0,0,,{\pos(540, 1170)}JUST THE REALITY.
+Dialogue: 1,0:00:15.40,0:00:16.28,CapB,,0,0,0,,{\pos(540, 1170)}BUT YEAH,
+Dialogue: 1,0:00:16.28,0:00:16.80,CapB,,0,0,0,,{\pos(540, 1170)}I THINK LIKE
+Dialogue: 1,0:00:16.80,0:00:17.68,CapB,,0,0,0,,{\pos(540, 1170)}MY BIGGEST {\c&H0000B3FF&}FEAR{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.68,0:00:18.28,CapB,,0,0,0,,{\pos(540, 1170)}IS THAT PEOPLE
+Dialogue: 1,0:00:18.28,0:00:19.16,CapB,,0,0,0,,{\pos(540, 1170)}DON'T TALK
+Dialogue: 1,0:00:19.16,0:00:20.02,CapB,,0,0,0,,{\pos(540, 1170)}ABOUT {\c&H0000B3FF&}HIM.{\c&H00FFFFFF&}

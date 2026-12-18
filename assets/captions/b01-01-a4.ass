@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapB,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,0,0,0,0,100,100,1,0,3,16,0,5,60,60,0,1
+
+Style: TitleB,Barlow Condensed Black,104,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TitleB,,0,0,0,,{\pos(540,1130)}NOT EVERYTHING HAPPENS\NFOR A REASON.
+Dialogue: 1,0:00:00.50,0:00:01.09,CapB,,0,0,0,,{\pos(540,1330)}AND I THINK
+Dialogue: 1,0:00:01.09,0:00:02.16,CapB,,0,0,0,,{\pos(540,1330)}WHAT THE CONCLUSION
+Dialogue: 1,0:00:02.16,0:00:02.77,CapB,,0,0,0,,{\pos(540,1330)}THAT I COME
+Dialogue: 1,0:00:02.77,0:00:03.92,CapB,,0,0,0,,{\pos(540,1330)}TO IS,
+Dialogue: 1,0:00:03.92,0:00:06.02,CapB,,0,0,0,,{\pos(540,1330)}JUST THAT
+Dialogue: 1,0:00:06.02,0:00:07.96,CapB,,0,0,0,,{\pos(540,1330)}WE LIVE IN
+Dialogue: 1,0:00:07.96,0:00:08.83,CapB,,0,0,0,,{\pos(540,1330)}A FALLEN WORLD
+Dialogue: 1,0:00:08.83,0:00:09.14,CapB,,0,0,0,,{\pos(540,1330)}AND,
+Dialogue: 1,0:00:09.14,0:00:09.85,CapB,,0,0,0,,{\pos(540,1330)}LIKE,
+Dialogue: 1,0:00:10.81,0:00:12.49,CapB,,0,0,0,,{\pos(540,1330)}EVERY SINGLE PERSON
+Dialogue: 1,0:00:13.37,0:00:14.83,CapB,,0,0,0,,{\pos(540,1330)}THAT IS ALIVE
+Dialogue: 1,0:00:14.83,0:00:15.74,CapB,,0,0,0,,{\pos(540,1330)}WILL GO
+Dialogue: 1,0:00:15.74,0:00:16.00,CapB,,0,0,0,,{\pos(540,1330)}THROUGH,
+Dialogue: 1,0:00:16.00,0:00:16.47,CapB,,0,0,0,,{\pos(540,1330)}LIKE,
+Dialogue: 1,0:00:16.47,0:00:17.43,CapB,,0,0,0,,{\pos(540,1330)}HARD THINGS.
+Dialogue: 1,0:00:17.90,0:00:18.85,CapB,,0,0,0,,{\pos(540,1330)}AND
+Dialogue: 1,0:00:18.85,0:00:19.51,CapB,,0,0,0,,{\pos(540,1330)}I DON'T ALWAYS
+Dialogue: 1,0:00:19.51,0:00:20.13,CapB,,0,0,0,,{\pos(540,1330)}THINK THAT THERE'S
+Dialogue: 1,0:00:20.13,0:00:20.63,CapB,,0,0,0,,{\pos(540,1330)}A WHY.
+Dialogue: 1,0:00:20.63,0:00:20.89,CapB,,0,0,0,,{\pos(540,1330)}LIKE,
+Dialogue: 1,0:00:20.89,0:00:21.71,CapB,,0,0,0,,{\pos(540,1330)}I DON'T NECESSARILY
+Dialogue: 1,0:00:21.71,0:00:22.39,CapB,,0,0,0,,{\pos(540,1330)}THINK THERE'S ALWAYS
+Dialogue: 1,0:00:22.39,0:00:22.59,CapB,,0,0,0,,{\pos(540,1330)}THIS,
+Dialogue: 1,0:00:22.59,0:00:23.32,CapB,,0,0,0,,{\pos(540,1330)}LIKE,
+Dialogue: 1,0:00:23.32,0:00:23.78,CapB,,0,0,0,,{\pos(540,1330)}{\c&H0000B3FF&}REASON{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.78,0:00:24.34,CapB,,0,0,0,,{\pos(540,1330)}WHY IT HAD
+Dialogue: 1,0:00:24.34,0:00:25.50,CapB,,0,0,0,,{\pos(540,1330)}TO HAPPEN.
+Dialogue: 1,0:00:25.50,0:00:26.15,CapB,,0,0,0,,{\pos(540,1330)}BUT I DO
+Dialogue: 1,0:00:26.15,0:00:27.10,CapB,,0,0,0,,{\pos(540,1330)}THINK
+Dialogue: 1,0:00:27.10,0:00:27.85,CapB,,0,0,0,,{\pos(540,1330)}THAT
+Dialogue: 1,0:00:27.85,0:00:28.84,CapB,,0,0,0,,{\pos(540,1330)}WHEN THESE THINGS
+Dialogue: 1,0:00:28.84,0:00:30.17,CapB,,0,0,0,,{\pos(540,1330)}HAPPEN,
+Dialogue: 1,0:00:30.17,0:00:31.16,CapB,,0,0,0,,{\pos(540,1330)}BECAUSE THEY WILL,
+Dialogue: 1,0:00:31.16,0:00:31.32,CapB,,0,0,0,,{\pos(540,1330)}LIKE,
+Dialogue: 1,0:00:31.32,0:00:31.84,CapB,,0,0,0,,{\pos(540,1330)}HARD THINGS WILL
+Dialogue: 1,0:00:31.84,0:00:32.14,CapB,,0,0,0,,{\pos(540,1330)}HAPPEN,
+Dialogue: 1,0:00:32.14,0:00:33.06,CapB,,0,0,0,,{\pos(540,1330)}I THINK
+Dialogue: 1,0:00:33.60,0:00:34.72,CapB,,0,0,0,,{\pos(540,1330)}THAT'S WHEN WE
+Dialogue: 1,0:00:34.72,0:00:35.07,CapB,,0,0,0,,{\pos(540,1330)}NEED
+Dialogue: 1,0:00:35.07,0:00:35.35,CapB,,0,0,0,,{\pos(540,1330)}{\c&H0000B3FF&}GOD{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.35,0:00:36.14,CapB,,0,0,0,,{\pos(540,1330)}THE MOST.
