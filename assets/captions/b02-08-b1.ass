@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapB,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H00000000,0,0,0,0,100,100,1,0,3,16,0,5,60,60,0,1
+Style: TitleB,Barlow Condensed Black,104,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+Style: Note988,Poppins,28,&H00FFFFFF,&H00FFFFFF,&H88000000,&H00000000,-1,0,0,0,100,100,0,0,3,12,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TitleB,,0,0,0,,{\pos(540,960)}STOP THROWING ADVICE\NAT GRIEVING PEOPLE.
+Dialogue: 1,0:00:00.50,0:00:00.72,CapB,,0,0,0,,{\pos(540,770)}SO THE BIGGEST
+Dialogue: 1,0:00:00.72,0:00:01.44,CapB,,0,0,0,,{\pos(540,770)}THING IS
+Dialogue: 1,0:00:02.20,0:00:03.50,CapB,,0,0,0,,{\pos(540,1170)}{\c&H0000B3FF&}DON'T{\c&H00FFFFFF&} OFFER ADVICE
+Dialogue: 1,0:00:03.50,0:00:05.22,CapB,,0,0,0,,{\pos(540,1170)}THAT'S NOT ASKED FOR.
+Dialogue: 1,0:00:06.30,0:00:07.82,CapB,,0,0,0,,{\pos(540,1170)}{\c&H0000B3FF&}DON'T{\c&H00FFFFFF&} JUST
+Dialogue: 1,0:00:08.25,0:00:09.32,CapB,,0,0,0,,{\pos(540,1170)}RANDOMLY THROW
+Dialogue: 1,0:00:09.32,0:00:10.70,CapB,,0,0,0,,{\pos(540,1170)}{\c&H0000B3FF&}SCRIPTURE{\c&H00FFFFFF&} LIKE IT'S
+Dialogue: 1,0:00:10.70,0:00:11.12,CapB,,0,0,0,,{\pos(540,1170)}GOING TO MAKE
+Dialogue: 1,0:00:11.12,0:00:12.24,CapB,,0,0,0,,{\pos(540,1170)}EVERYTHING BETTER.
+Dialogue: 1,0:00:13.02,0:00:14.78,CapB,,0,0,0,,{\pos(540,1170)}THE BIBLE IS THE
+Dialogue: 1,0:00:14.78,0:00:16.53,CapB,,0,0,0,,{\pos(540,1170)}MANUAL TO LIFE
+Dialogue: 1,0:00:16.53,0:00:18.20,CapB,,0,0,0,,{\pos(540,1170)}BUT THAT PERSON IN
+Dialogue: 1,0:00:18.20,0:00:19.08,CapB,,0,0,0,,{\pos(540,1170)}IN THE MIDDLE OF
+Dialogue: 1,0:00:19.08,0:00:20.06,CapB,,0,0,0,,{\pos(540,1170)}THAT THAT'S NOT WHAT
+Dialogue: 1,0:00:20.06,0:00:20.80,CapB,,0,0,0,,{\pos(540,1170)}THEY NEED.
+Dialogue: 1,0:00:20.80,0:00:21.74,CapB,,0,0,0,,{\pos(540,1170)}IT'S NOT WHAT THEY
+Dialogue: 1,0:00:21.74,0:00:22.44,CapB,,0,0,0,,{\pos(540,1170)}WANT TO HEAR.
+Dialogue: 1,0:00:22.94,0:00:23.86,CapB,,0,0,0,,{\pos(540,1170)}SURE {\c&H0000B3FF&}SCRIPTURE{\c&H00FFFFFF&} HOLDS
+Dialogue: 1,0:00:23.86,0:00:25.52,CapB,,0,0,0,,{\pos(540,1170)}VALUE ABSOLUTELY
+Dialogue: 1,0:00:26.79,0:00:27.94,CapB,,0,0,0,,{\pos(540,1170)}BUT THAT'S NOT GOING
+Dialogue: 1,0:00:27.94,0:00:29.13,CapB,,0,0,0,,{\pos(540,1170)}TO {\c&H0000B3FF&}FIX THE PROBLEM.{\c&H00FFFFFF&}
